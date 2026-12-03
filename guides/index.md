@@ -85,13 +85,13 @@ Spending the entire budget on the watch and nothing on servicing is a common mis
 
 <div class="wt-checklist" markdown="1">
 
-- [ ] I know the watch's main purpose and how often I will wear it.
-- [ ] I have checked lug-to-lug length and thickness against my wrist.
-- [ ] I understand the movement type and its servicing needs.
-- [ ] I have confirmed the water resistance is right for my routine.
-- [ ] I know the lug width and whether straps are easy to source.
-- [ ] I have read the warranty and return policy.
-- [ ] I have budgeted for a service and insurance.
+- ✅ I know the watch's main purpose and how often I will wear it.
+- ✅ I have checked lug-to-lug length and thickness against my wrist.
+- ✅ I understand the movement type and its servicing needs.
+- ✅ I have confirmed the water resistance is right for my routine.
+- ✅ I know the lug width and whether straps are easy to source.
+- ✅ I have read the warranty and return policy.
+- ✅ I have budgeted for a service and insurance.
 
 </div>
 

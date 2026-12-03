@@ -71,14 +71,14 @@ Use a specialist authentication service or have the watch inspected by an indepe
 
 <div class="wt-checklist" markdown="1">
 
-- [ ] I have compared the price with recent sales of the same reference.
-- [ ] I know whether the watch is a full set and what is missing.
-- [ ] I have the service history in writing.
-- [ ] I have close-up photos of the case, lugs, caseback and clasp.
-- [ ] I have asked whether the dial, hands and bezel are original.
-- [ ] I understand the return window and who pays return shipping.
-- [ ] I have budgeted for a service if the history is unknown.
-- [ ] I am paying through a method with buyer protection.
+- ✅ I have compared the price with recent sales of the same reference.
+- ✅ I know whether the watch is a full set and what is missing.
+- ✅ I have the service history in writing.
+- ✅ I have close-up photos of the case, lugs, caseback and clasp.
+- ✅ I have asked whether the dial, hands and bezel are original.
+- ✅ I understand the return window and who pays return shipping.
+- ✅ I have budgeted for a service if the history is unknown.
+- ✅ I am paying through a method with buyer protection.
 
 </div>
 
