@@ -1,6 +1,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="theme-storage-key" content="wt-theme">
+  <meta name="search-index" content="{{ '/search.json' | relative_url }}">
+
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('wt-theme');
+        var dark = stored === 'dark' || (!stored && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (dark) document.documentElement.setAttribute('data-theme', 'dark');
+      } catch (e) {}
+    })();
+  </script>
 
   {%- if page.url == "/" or page.title == nil -%}
   <title>{{ site.title }}</title>
@@ -16,7 +28,7 @@
   {%- endif -%}
 
   {% if site.mobile-theme-col %}
-  <meta name="theme-color" content="{{ site.mobile-theme-col }}">
+  <meta name="theme-color" content="{{ site.mobile-theme-col }}" data-light="{{ site.mobile-theme-col }}" data-dark="#050b12">
   {% endif %}
 
   <link rel="preconnect" href="https://fonts.googleapis.com">

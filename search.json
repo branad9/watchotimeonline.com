@@ -1,0 +1,34 @@
+---
+layout: null
+sitemap: false
+---
+{%- assign searchable_pages = site.pages | where_exp: "p", "p.title" -%}
+{%- assign first = true -%}
+[
+{%- for p in searchable_pages -%}
+  {%- assign skip = false -%}
+  {%- if p.url == '/404.html' or p.url == '/thanks/' or p.url == '/search/' -%}{%- assign skip = true -%}{%- endif -%}
+  {%- unless skip -%}
+    {%- unless first -%},{%- endunless -%}
+    {
+      "title": {{ p.title | jsonify }},
+      "url": {{ p.url | relative_url | jsonify }},
+      "kind": "Page",
+      "description": {{ p.description | default: "" | strip_html | normalize_whitespace | jsonify }},
+      "content": {{ p.content | strip_html | normalize_whitespace | truncatewords: 300 | jsonify }}
+    }
+    {%- assign first = false -%}
+  {%- endunless -%}
+{%- endfor -%}
+{%- for post in site.posts -%}
+  {%- unless first -%},{%- endunless -%}
+  {
+    "title": {{ post.title | jsonify }},
+    "url": {{ post.url | relative_url | jsonify }},
+    "kind": "Post",
+    "description": {{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncatewords: 40 | jsonify }},
+    "content": {{ post.content | strip_html | normalize_whitespace | truncatewords: 300 | jsonify }}
+  }
+  {%- assign first = false -%}
+{%- endfor -%}
+]

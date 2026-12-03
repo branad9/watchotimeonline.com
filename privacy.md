@@ -18,15 +18,15 @@ Watcho Time is written and maintained by Arvind Sharma in Mumbai, India. Questio
 
 The site is hosted on GitHub Pages. Like most web hosts, GitHub may record technical information such as your IP address, browser type and the pages requested in its server logs for security and operational purposes. Watcho Time does not receive or use those logs to identify individual visitors.
 
-The site does not set its own cookies and does not use Google Analytics or any other tracking service.
+The site does not set its own cookies and does not use Google Analytics or any other tracking service. Fonts are loaded from Google Fonts, which may receive your IP address as part of serving the files; see Google's privacy policy for details.
 
 ## The contact form
 
-If you send a message through the contact form, the details you enter — your name, email address and message — are delivered to a form-handling service (currently Formspree) and then to the site author. They are used only to read and reply to your message.
+If you send a message through the contact form, the details you enter — your name, email address, phone number and message — are delivered through Google Forms and then to the site author. They are used only to read and reply to your message.
 
-- Your email address is not added to a mailing list and is not sold or shared for marketing.
+- Your email address and phone number are not added to a mailing list and are not sold or shared for marketing.
 - Messages are kept only as long as needed to deal with the enquiry, or as required for legal or accounting purposes.
-- Formspree processes form submissions on its own infrastructure. Its privacy policy applies to that processing.
+- Google Forms processes form submissions on Google's infrastructure. Google's privacy policy applies to that processing.
 
 Please do not send sensitive personal information, payment details, serial numbers of watches you own, or identity documents through the form.
 
