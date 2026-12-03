@@ -1,0 +1,36 @@
+---
+layout: page
+title: Blog
+subtitle: "Every Watcho Time guide, in one place."
+description: "All luxury watch guides, buying checklists and pre-owned advice on Watcho Time."
+permalink: /blog/
+---
+
+{% if site.posts.size > 0 %}
+<div class="wt-latest">
+  {% for post in site.posts %}
+  <article class="post-preview">
+    <a href="{{ post.url | relative_url }}">
+      <h2 class="post-title">{{ post.title }}</h2>
+      {% if post.subtitle %}
+      <h3 class="post-subtitle">{{ post.subtitle }}</h3>
+      {% else %}
+      <h3 class="post-subtitle">{{ post.excerpt | strip_html | truncatewords: 26 }}</h3>
+      {% endif %}
+    </a>
+    <p class="post-meta">By {{ post.author | default: site.author.name }} on {{ post.date | date: '%B %-d, %Y' }}</p>
+  </article>
+  {% endfor %}
+</div>
+{% else %}
+<p class="wt-intro">The first guides are on their way. Good watch writing means checking specifications, service intervals and real-world sizing rather than paraphrasing a press release.</p>
+<div class="wt-empty">
+  <p>Start with one of these instead:</p>
+  <ul>
+    <li><a href="{{ '/guides/' | relative_url }}">Watch Guides</a> — movements, case size and buying checklists.</li>
+    <li><a href="{{ '/pre-owned/' | relative_url }}">Pre-Owned Buying</a> — paperwork, service history and red flags.</li>
+    <li><a href="{{ '/basics/' | relative_url }}">Watch Basics</a> — the glossary.</li>
+  </ul>
+  <p><a href="{{ '/feed.xml' | relative_url }}">Subscribe to the RSS feed</a> to see new guides as they are published.</p>
+</div>
+{% endif %}

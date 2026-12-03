@@ -1,0 +1,385 @@
+/* -------------------------------------------------------------------------
+   Watcho Time — brand layer on top of Beautiful Jekyll 6
+   ------------------------------------------------------------------------- */
+
+:root {
+  --wt-navy: #0d1b2a;
+  --wt-navy-soft: #1f3b57;
+  --wt-ink: #1c2733;
+  --wt-ink-soft: #4c5c6b;
+  --wt-paper: #fbfaf6;
+  --wt-gold: #c8a45c;
+  --wt-gold-dark: #8a6a2f;
+  --wt-line: #ddd6c8;
+}
+
+body {
+  background-color: var(--wt-paper);
+  color: var(--wt-ink);
+  font-family: "IBM Plex Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "Newsreader", Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--wt-ink);
+}
+
+a {
+  color: var(--wt-gold-dark);
+}
+
+a:hover,
+a:focus {
+  color: var(--wt-navy);
+}
+
+p {
+  margin-bottom: 1.35rem;
+}
+
+blockquote {
+  border-left: 3px solid var(--wt-gold);
+  padding-left: 1.15rem;
+  color: var(--wt-ink-soft);
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1.3rem;
+}
+
+/* --- Navbar ------------------------------------------------------------ */
+
+.navbar-custom {
+  font-family: "IBM Plex Sans", sans-serif;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .navbar-nav .nav-link {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.navbar-custom .navbar-brand {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+
+/* --- Header ------------------------------------------------------------ */
+
+.intro-header.no-img,
+.intro-header .page-heading,
+.intro-header .post-heading {
+  color: #fff;
+}
+
+.intro-header.no-img {
+  background-color: var(--wt-navy);
+  background-image:
+    radial-gradient(circle at 14% 20%, rgba(200, 164, 92, 0.22), transparent 42%),
+    radial-gradient(circle at 86% 85%, rgba(31, 59, 87, 0.75), transparent 55%),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 32px),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 32px),
+    linear-gradient(140deg, #08131f, #0d1b2a 45%, #1f3b57);
+  border-bottom: 3px solid var(--wt-gold);
+}
+
+.intro-header.no-img .page-heading h1,
+.intro-header.no-img .post-heading h1 {
+  font-size: clamp(2.1rem, 5vw, 3.4rem);
+  font-weight: 600;
+}
+
+.intro-header.no-img .page-subheading,
+.intro-header.no-img .post-subheading {
+  color: rgba(255, 255, 255, 0.72);
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+}
+
+.intro-header.no-img .post-heading .post-meta {
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.intro-header.no-img hr.small {
+  border-color: var(--wt-gold);
+  max-width: 60px;
+}
+
+/* --- Home sections ----------------------------------------------------- */
+
+.wt-intro {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1.45rem;
+  line-height: 1.55;
+  color: var(--wt-ink-soft);
+  max-width: 780px;
+  margin-bottom: 2.4rem;
+}
+
+.wt-section-title {
+  margin: 3rem 0 1.2rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid var(--wt-line);
+  font-size: 1.9rem;
+}
+
+.wt-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 767px) {
+  .wt-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.wt-card {
+  display: block;
+  height: 100%;
+  padding: 1.4rem 1.3rem 1.2rem;
+  background: #fff;
+  border: 1px solid var(--wt-line);
+  border-top: 3px solid var(--wt-navy);
+  color: var(--wt-ink);
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wt-card:hover,
+.wt-card:focus {
+  text-decoration: none;
+  color: var(--wt-ink);
+  border-top-color: var(--wt-gold);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(13, 27, 42, 0.08);
+}
+
+.wt-card .wt-kicker {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--wt-gold-dark);
+}
+
+.wt-card h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.45rem;
+}
+
+.wt-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--wt-ink-soft);
+}
+
+.wt-latest .post-preview {
+  margin-bottom: 2rem;
+  padding-bottom: 1.6rem;
+  border-bottom: 1px solid var(--wt-line);
+}
+
+.wt-latest .post-preview a {
+  color: var(--wt-ink);
+}
+
+.wt-latest .post-preview a:hover {
+  text-decoration: none;
+  color: var(--wt-gold-dark);
+}
+
+.wt-latest .post-title {
+  font-size: 1.8rem;
+  margin-bottom: 0.3rem;
+}
+
+.wt-latest .post-subtitle {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: var(--wt-ink-soft);
+}
+
+.wt-latest .post-meta {
+  margin-top: 0.4rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8a8272;
+}
+
+.wt-empty {
+  max-width: 700px;
+  padding: 1.6rem 1.7rem;
+  background: #fff;
+  border: 1px solid var(--wt-line);
+  border-left: 3px solid var(--wt-gold);
+}
+
+.wt-about {
+  margin-top: 2.6rem;
+  padding: 1.6rem 1.8rem;
+  background: #f2eee5;
+  border-left: 3px solid var(--wt-navy);
+}
+
+.wt-about p {
+  margin-bottom: 0.7rem;
+}
+
+/* --- Article typography ------------------------------------------------ */
+
+.blog-post h2,
+.post-content h2 {
+  margin-top: 2.6rem;
+  font-size: 1.9rem;
+}
+
+.blog-post h3,
+.post-content h3 {
+  margin-top: 2rem;
+  font-size: 1.45rem;
+}
+
+.blog-post ul,
+.blog-post ol,
+.post-content ul,
+.post-content ol {
+  margin-bottom: 1.4rem;
+}
+
+.blog-post li,
+.post-content li {
+  margin-bottom: 0.45rem;
+}
+
+.blog-post table {
+  width: 100%;
+  margin: 1.8rem 0;
+  font-size: 0.92rem;
+  border-collapse: collapse;
+}
+
+.blog-post th,
+.blog-post td {
+  padding: 0.7rem 0.8rem;
+  border-bottom: 1px solid var(--wt-line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.blog-post th {
+  background: #f2eee5;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.wt-disclosure {
+  margin-top: 3rem;
+  font-size: 0.8rem;
+  color: #8a8272;
+}
+
+.wt-checklist {
+  padding: 1.3rem 1.5rem;
+  background: #fff;
+  border: 1px solid var(--wt-line);
+}
+
+/* --- Contact form ------------------------------------------------------ */
+
+.wt-form label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--wt-ink-soft);
+}
+
+.wt-form .form-control {
+  border-radius: 0;
+  border-color: var(--wt-line);
+  background: #fff;
+}
+
+.wt-form .form-control:focus {
+  border-color: var(--wt-gold);
+  box-shadow: 0 0 0 0.15rem rgba(200, 164, 92, 0.18);
+}
+
+.wt-form .btn {
+  border-radius: 0;
+  background: var(--wt-navy);
+  border-color: var(--wt-navy);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.8rem 1.5rem;
+}
+
+.wt-form .btn:hover,
+.wt-form .btn:focus {
+  background: var(--wt-gold-dark);
+  border-color: var(--wt-gold-dark);
+}
+
+/* --- Footer ------------------------------------------------------------ */
+
+footer {
+  margin-top: 4rem;
+  background: var(--wt-navy);
+  color: rgba(255, 255, 255, 0.6);
+}
+
+footer .footer-links {
+  margin-bottom: 1.2rem;
+}
+
+footer .footer-links a {
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+footer .footer-links a:hover {
+  color: #fff;
+}
+
+footer .footer-note {
+  max-width: 620px;
+  margin: 0 auto 1rem;
+  font-size: 0.8rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.48);
+}
+
+footer .copyright,
+footer .theme-by {
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+footer .theme-by a {
+  color: rgba(255, 255, 255, 0.55);
+}

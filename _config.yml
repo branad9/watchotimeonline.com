@@ -1,0 +1,103 @@
+# ---------------------------------------------------------------------------
+# Watcho Time — site configuration
+# Theme: Beautiful Jekyll 6.0.1 (loaded as a remote theme from GitHub)
+# ---------------------------------------------------------------------------
+
+title: "Watcho Time | Luxury Watch Guides & Buying Tips"
+short_title: "Watcho Time"
+description: "Beginner-friendly luxury watch guides, buying checklists and pre-owned watch tips. Learn how to choose a watch you will love and wear for years."
+slogan: "Know your watch before you buy it."
+keywords: "luxury watch buying guide, pre-owned luxury watches, automatic vs quartz watches, watch buying tips for beginners, watch care and maintenance, how to buy a pre-owned watch"
+
+url: "https://watchotimeonline.com"
+baseurl: ""
+lang: "en"
+
+author:
+  name: "Arvind Sharma"
+  bio: "Arvind Sharma is a Mumbai-based software developer with a methodical approach to research. Watcho Time brings that approach to luxury watches, with beginner-friendly buying guides and pre-owned checklists."
+  location: "Mumbai, India"
+
+remote_theme: daattali/beautiful-jekyll@6.0.1
+
+# Contact form. Create a free form at https://formspree.io and paste the
+# endpoint here (it looks like https://formspree.io/f/abcdwxyz).
+# Until it is set, the contact page shows a short "form coming soon" notice.
+contact_form_endpoint: ""
+
+# Navigation
+navbar-links:
+  Home: "/"
+  Blog: "/blog/"
+  Watch Guides: "/guides/"
+  Pre-Owned Buying: "/pre-owned/"
+  Watch Basics: "/basics/"
+  About: "/about/"
+  Contact: "/contact/"
+
+navbar-var-length: true
+round-avatar: false
+post_search: false
+edit_page_button: false
+
+# Sharing and feeds
+rss-description: "Beginner-friendly luxury watch guides, buying checklists and pre-owned watch tips."
+excerpt_length: 40
+feed_show_excerpt: true
+feed_show_tags: false
+share-links-active: {}
+
+# Theme colours
+navbar-col: "#0d1b2a"
+navbar-text-col: "#f4f7fa"
+navbar-border-col: "#1f3b57"
+page-col: "#fbfaf6"
+text-col: "#1c2733"
+link-col: "#8a6a2f"
+hover-col: "#a8843f"
+footer-col: "#0d1b2a"
+footer-text-col: "#b9c6d2"
+footer-link-col: "#f4f7fa"
+footer-hover-col: "#c8a45c"
+mobile-theme-col: "#0d1b2a"
+
+site-css:
+  - "/assets/css/custom.css"
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+permalink: /blog/:title/
+timezone: Asia/Kolkata
+date_format: "%B %-d, %Y"
+
+kramdown:
+  input: GFM
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "Arvind Sharma"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "page"
+
+logo: "/assets/img/og-default.png"
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - node_modules
+  - vendor
