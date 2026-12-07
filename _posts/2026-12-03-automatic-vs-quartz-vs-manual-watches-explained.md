@@ -80,7 +80,7 @@ For more terms you may see in listings, see our [Watch Basics glossary]({{ '/bas
 - ✅ I understand that mechanical watches need periodic servicing
 - ✅ I have checked the power reserve of any automatic I am considering
 - ✅ I know to keep mechanical watches away from strong magnets
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

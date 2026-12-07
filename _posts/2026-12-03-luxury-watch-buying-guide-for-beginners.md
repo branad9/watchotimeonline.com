@@ -73,7 +73,7 @@ We cover this in more detail in our [pre-owned buying guide]({{ '/pre-owned/' | 
 - ✅ I know who will service it and roughly what that costs
 - ✅ For pre-owned, I have asked about papers, service history and polishing
 - ✅ I have read the seller’s written return policy
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

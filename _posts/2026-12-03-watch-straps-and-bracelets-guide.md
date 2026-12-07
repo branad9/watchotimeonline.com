@@ -78,7 +78,7 @@ Replace any strap that is cracked, frayed or loose, since a failing strap can dr
 - ✅ The strap material suits how I use the watch
 - ✅ I have checked buckle width and strap length
 - ✅ I have the right spring-bar tool, or I will ask a watchmaker to fit it
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

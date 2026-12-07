@@ -94,7 +94,7 @@ Keep your service receipts. They support the watch’s history and its value if 
 - ✅ Keep mechanical watches away from magnets
 - ✅ Store it dry and away from sunlight
 - ✅ Follow the manufacturer’s servicing guidance and keep the receipts
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

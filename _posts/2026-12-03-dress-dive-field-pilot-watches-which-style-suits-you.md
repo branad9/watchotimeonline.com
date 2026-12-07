@@ -89,7 +89,7 @@ Then check the practical points: the fit on your wrist, the movement type, the w
 - ✅ I know what water resistance I actually need
 - ✅ I have checked servicing costs for the movement type
 - ✅ I have compared at least three watches in the style I like
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

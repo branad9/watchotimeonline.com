@@ -84,7 +84,7 @@ Compare the watch with several similar listings of the same reference, condition
 - ✅ I have read the written return and authentication policy
 - ✅ I am paying through a method with buyer protection
 - ✅ I have compared the price with similar listings
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

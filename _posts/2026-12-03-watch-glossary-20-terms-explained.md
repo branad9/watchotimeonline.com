@@ -70,7 +70,7 @@ Next time you read a listing, check for these points:
 - ✅ Does the listing mention a full set, service history and any polishing?
 - ✅ Are the reference and serial numbers shown in clear photos?
 - ✅ Does the seller confirm that all parts are original?
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

@@ -47,7 +47,7 @@ Simple habits keep a watch running and looking good for years.
 - For pre-owned, I have asked about papers, polishing, parts and service history
 - I have read the seller’s written return policy
 
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## How this site works
 
