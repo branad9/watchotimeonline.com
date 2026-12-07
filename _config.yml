@@ -28,6 +28,7 @@ lead_endpoint: "https://docs.google.com/forms/d/e/1FAIpQLSc1iahrhsAxuATlMJTUrY84
 # Navigation
 navbar-links:
   Home: "/"
+  Start Here: "/start-here/"
   Blog: "/blog/"
   Watch Guides: "/guides/"
   Pre-Owned Buying: "/pre-owned/"
