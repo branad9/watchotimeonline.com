@@ -488,6 +488,27 @@ body:has(.wt-method) .intro-header.no-img .page-heading h1 {
   color: rgba(236, 216, 169, 0.6);
 }
 
+/* At desktop widths the seal is shown, so give the hero copy the full
+   container width and reserve the right-hand zone for the seal. This keeps
+   long headings from running underneath the emblem. */
+@media (min-width: 1200px) {
+  .intro-header.no-img .row > [class*="col-"] {
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-left: 0;
+  }
+
+  .intro-header.no-img .page-heading,
+  .intro-header.no-img .post-heading {
+    max-width: none;
+    padding-right: 300px;
+  }
+
+  .hero-seal {
+    right: 10px;
+  }
+}
+
 /* --- Home sections ----------------------------------------------------- */
 
 .wt-intro {
