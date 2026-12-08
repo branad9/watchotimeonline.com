@@ -73,11 +73,11 @@ Replace any strap that is cracked, frayed or loose, since a failing strap can dr
 
 ## Strap checklist
 
-- ✅ I have measured the lug width in millimetres
-- ✅ I have checked that the watch does not have proprietary lugs
-- ✅ The strap material suits how I use the watch
-- ✅ I have checked buckle width and strap length
-- ✅ I have the right spring-bar tool, or I will ask a watchmaker to fit it
+- I have measured the lug width in millimetres
+- I have checked that the watch does not have proprietary lugs
+- The strap material suits how I use the watch
+- I have checked buckle width and strap length
+- I have the right spring-bar tool, or I will ask a watchmaker to fit it
 
 
 ## Final thoughts

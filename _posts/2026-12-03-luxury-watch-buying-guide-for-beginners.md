@@ -66,13 +66,13 @@ We cover this in more detail in our [pre-owned buying guide]({{ '/pre-owned/' | 
 
 ## Your pre-purchase checklist
 
-- ✅ I have chosen a movement type whose upkeep I will actually keep up with
-- ✅ I have checked lug-to-lug length and thickness against my wrist
-- ✅ I know what crystal and case material the watch uses
-- ✅ I understand what its water resistance rating really means
-- ✅ I know who will service it and roughly what that costs
-- ✅ For pre-owned, I have asked about papers, service history and polishing
-- ✅ I have read the seller’s written return policy
+- I have chosen a movement type whose upkeep I will actually keep up with
+- I have checked lug-to-lug length and thickness against my wrist
+- I know what crystal and case material the watch uses
+- I understand what its water resistance rating really means
+- I know who will service it and roughly what that costs
+- For pre-owned, I have asked about papers, service history and polishing
+- I have read the seller’s written return policy
 
 
 ## Final thoughts

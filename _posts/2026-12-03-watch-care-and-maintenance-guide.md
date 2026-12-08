@@ -87,13 +87,13 @@ Keep your service receipts. They support the watch’s history and its value if 
 
 ## A simple care routine
 
-- ✅ Wipe the watch with a soft cloth after wearing it
-- ✅ Do a gentle deeper clean every so often, with the crown secured
-- ✅ Check the strap or bracelet for wear
-- ✅ Avoid hot water, steam and strong chemicals
-- ✅ Keep mechanical watches away from magnets
-- ✅ Store it dry and away from sunlight
-- ✅ Follow the manufacturer’s servicing guidance and keep the receipts
+- Wipe the watch with a soft cloth after wearing it
+- Do a gentle deeper clean every so often, with the crown secured
+- Check the strap or bracelet for wear
+- Avoid hot water, steam and strong chemicals
+- Keep mechanical watches away from magnets
+- Store it dry and away from sunlight
+- Follow the manufacturer’s servicing guidance and keep the receipts
 
 
 ## Final thoughts

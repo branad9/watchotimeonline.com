@@ -83,12 +83,12 @@ Then check the practical points: the fit on your wrist, the movement type, the w
 
 ## A style-choice checklist
 
-- ✅ I have thought about what I wear most days
-- ✅ I know which style, such as dress, dive or field, suits that
-- ✅ I have checked the lug-to-lug length and thickness against my wrist
-- ✅ I know what water resistance I actually need
-- ✅ I have checked servicing costs for the movement type
-- ✅ I have compared at least three watches in the style I like
+- I have thought about what I wear most days
+- I know which style, such as dress, dive or field, suits that
+- I have checked the lug-to-lug length and thickness against my wrist
+- I know what water resistance I actually need
+- I have checked servicing costs for the movement type
+- I have compared at least three watches in the style I like
 
 
 ## Final thoughts

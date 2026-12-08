@@ -64,12 +64,12 @@ Here are 20 terms, in plain English. They are grouped by topic so you can find w
 
 Next time you read a listing, check for these points:
 
-- ✅ Is the movement type clear, and do I understand what it needs?
-- ✅ Are the case size and lug-to-lug given?
-- ✅ Which crystal and water resistance rating does it have, and is the rating still reliable?
-- ✅ Does the listing mention a full set, service history and any polishing?
-- ✅ Are the reference and serial numbers shown in clear photos?
-- ✅ Does the seller confirm that all parts are original?
+- Is the movement type clear, and do I understand what it needs?
+- Are the case size and lug-to-lug given?
+- Which crystal and water resistance rating does it have, and is the rating still reliable?
+- Does the listing mention a full set, service history and any polishing?
+- Are the reference and serial numbers shown in clear photos?
+- Does the seller confirm that all parts are original?
 
 
 ## Final thoughts
