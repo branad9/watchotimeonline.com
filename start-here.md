@@ -1,42 +1,40 @@
 ---
 layout: page
 title: "Start Here: A Beginner’s Guide to Buying and Owning a Luxury Watch"
-description: "New to luxury watches? Follow this path from basic terms and movements to choosing a style, buying pre-owned, picking a strap and caring for your watch."
+description: "New to luxury watches? Follow this path from basic terms and movements to choosing a style, buying pre-owned and caring for your watch."
 permalink: /start-here/
 ---
 
-Welcome to Watcho Time. Watches come with a lot of jargon and a lot of opinions, which can make a first purchase feel intimidating. This page arranges our guides in a logical order so you can learn what you need, step by step.
+Welcome to Watcho Time. Watches come with a lot of jargon and a lot of opinions, which can make a first purchase feel intimidating. Start with the three guides below, then browse everything by topic.
 
-You do not have to read everything. Start at the stage that matches where you are.
+## Start with these three
 
-## Stage 1: Learn the language and the basics
-
-Understanding a few core ideas makes every listing and review easier to read.
-
-* [Luxury Watch Buying Guide for Beginners: What to Know Before You Spend]({% post_url 2026-12-03-luxury-watch-buying-guide-for-beginners %}) is the best overall starting point.
-* [Watch Glossary: 20 Terms Every Beginner Should Know]({% post_url 2026-12-03-watch-glossary-20-terms-explained %}) explains common jargon in plain English.
-* [Automatic vs Quartz vs Manual Watches Explained]({% post_url 2026-12-03-automatic-vs-quartz-vs-manual-watches-explained %}) covers how the three main movement types differ and what each needs from you.
-
-## Stage 2: Choose a style that suits you
-
-Once you understand the basics, think about what you will wear and where.
-
-* [Dress, Dive, Field and Pilot Watches: Which Style Suits You?]({% post_url 2026-12-03-dress-dive-field-pilot-watches-which-style-suits-you %}) helps you match a watch family to your life.
-* [Watch Straps and Bracelets: A Beginner’s Guide to Choosing and Changing]({% post_url 2026-12-03-watch-straps-and-bracelets-guide %}) shows how a strap can change how a watch looks and feels.
-
-## Stage 3: Buy with confidence
-
-If you are considering a pre-owned watch, a little homework protects you.
-
-* [Pre-Owned Luxury Watch Checklist: What to Verify Before You Buy]({% post_url 2026-12-03-pre-owned-luxury-watch-checklist %}) lists the papers, condition points, parts and seller policies to check.
+* [Luxury Watch Buying Guide for Beginners: What to Know Before You Spend]({% post_url 2026-12-03-luxury-watch-buying-guide-for-beginners %})
+* [Watch Glossary: 20 Terms Every Beginner Should Know]({% post_url 2026-12-03-watch-glossary-20-terms-explained %})
+* [Pre-Owned Luxury Watch Checklist: What to Verify Before You Buy]({% post_url 2026-12-03-pre-owned-luxury-watch-checklist %})
 
 I am not a watchmaker or an appraiser. For an expensive watch, consider an independent inspection and always get the seller’s return terms in writing.
 
-## Stage 4: Look after your watch
+## All guides by topic
+{% assign slugs = "watch-basics,watch-guides,pre-owned-buying,watch-care" | split: "," %}
+{% assign names = "Watch Basics,Watch Guides,Pre-Owned Buying,Watch Care and Maintenance" | split: "," %}
 
-Simple habits keep a watch running and looking good for years.
+{% assign max_posts = 5 %}
+{% for slug in slugs %}
+{% assign topic_posts = site.categories[slug] %}
+{% if topic_posts.size > 0 %}
+### {{ names[forloop.index0] }}
 
-* [Watch Care and Maintenance: Cleaning, Storage and Servicing]({% post_url 2026-12-03-watch-care-and-maintenance-guide %}) covers cleaning, water, magnets, storage and when to service.
+<ul>
+{% for post in topic_posts limit: max_posts %}
+<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>: {{ post.description | escape }}</li>
+{% endfor %}
+</ul>
+{% if topic_posts.size > max_posts %}
+<p><em>{{ topic_posts.size | minus: max_posts }} more in this topic. <a href="{{ '/blog/' | relative_url }}">Browse all posts</a>.</em></p>
+{% endif %}
+{% endif %}
+{% endfor %}
 
 ## A short checklist before you buy
 
@@ -46,8 +44,6 @@ Simple habits keep a watch running and looking good for years.
 - I know who will service the watch and roughly what it costs
 - For pre-owned, I have asked about papers, polishing, parts and service history
 - I have read the seller’s written return policy
-
-
 
 ## How this site works
 
