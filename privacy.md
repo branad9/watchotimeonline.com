@@ -16,7 +16,7 @@ Watcho Time is written and maintained by Arvind Sharma in Mumbai, India. Questio
 
 ## Data collected when you visit
 
-The site is hosted on GitHub Pages. Like most web hosts, GitHub may record technical information such as your IP address, browser type and the pages requested in its server logs for security and operational purposes. Watcho Time does not receive or use those logs to identify individual visitors.
+The site may record technical information such as your IP address, browser type and the pages requested in its server logs for security and operational purposes. Watcho Time does not receive or use those logs to identify individual visitors.
 
 The site does not set its own cookies and does not use Google Analytics or any other tracking service. Fonts are loaded from Google Fonts, which may receive your IP address as part of serving the files; see Google's privacy policy for details.
 
