@@ -1,0 +1,31 @@
+---
+layout: page
+title: Archive
+subtitle: "Every Watcho Time guide, grouped by year."
+description: "The complete archive of Watcho Time guides, newest first."
+permalink: /archive/
+---
+
+<p class="wt-intro">The complete index of everything published here, newest first. If you prefer a shorter feed, the <a href="{{ '/blog/' | relative_url }}">blog</a> shows five recent entries at a time; this page holds the full list.</p>
+
+{% assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+{% for year in posts_by_year %}
+<section class="wt-archive-year">
+  <h2 class="wt-archive-year__title">{{ year.name }}</h2>
+  <ul class="wt-archive-list">
+    {% for post in year.items %}
+    <li>
+      <span class="wt-archive-list__date">{{ post.date | date: "%b %-d" }}</span>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      {% if post.description %}
+      <span class="wt-archive-list__sub">{{ post.description | strip_html | truncatewords: 22 }}</span>
+      {% elsif post.subtitle %}
+      <span class="wt-archive-list__sub">{{ post.subtitle }}</span>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+
+<p class="wt-archive-footer">Looking for a particular page rather than a post? Use the <a href="{{ '/tags/' | relative_url }}">topic index</a>, the <a href="{{ '/sitemap/' | relative_url }}">HTML sitemap</a> or the <a href="{{ '/search/' | relative_url }}">search page</a>.</p>

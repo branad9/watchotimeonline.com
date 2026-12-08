@@ -27,14 +27,11 @@ lead_endpoint: "https://docs.google.com/forms/d/e/1FAIpQLSc1iahrhsAxuATlMJTUrY84
 
 # Navigation
 navbar-links:
-  Home: "/"
   Start Here: "/start-here/"
-  Blog: "/blog/"
   Watch Guides: "/guides/"
   Pre-Owned Buying: "/pre-owned/"
   Watch Basics: "/basics/"
-  About: "/about/"
-  Contact: "/contact/"
+  Blog: "/blog/"
 
 navbar-var-length: true
 round-avatar: false
@@ -72,6 +69,11 @@ permalink: /blog/:title/
 timezone: Asia/Kolkata
 date_format: "%B %-d, %Y"
 
+# Static blog pagination (jekyll-paginate is supported by GitHub Pages).
+# Produces real pages at /blog/page/2/, /blog/page/3/, ...
+paginate: 5
+paginate_path: "/blog/page/:num/"
+
 kramdown:
   input: GFM
 
@@ -80,6 +82,7 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-feed
+  - jekyll-paginate
 
 defaults:
   - scope:

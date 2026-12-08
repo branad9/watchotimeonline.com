@@ -1,26 +1,50 @@
 <footer>
   <div class="container-md beautiful-jekyll-footer">
-    <div class="row">
-      <div class="col-xl-8 offset-xl-2 col-lg-10 offset-lg-1">
-        <ul class="list-inline footer-links text-center">
-          <li class="list-inline-item"><a href="{{ '/about/' | relative_url }}">About</a></li>
-          <li class="list-inline-item"><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
-          <li class="list-inline-item"><a href="{{ '/disclosure/' | relative_url }}">Affiliate Disclosure</a></li>
-          <li class="list-inline-item"><a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a></li>
-          <li class="list-inline-item"><a href="{{ '/terms/' | relative_url }}">Terms of Use</a></li>
-          <li class="list-inline-item"><a href="{{ '/search/' | relative_url }}">Search</a></li>
-          <li class="list-inline-item"><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
-        </ul>
-        <p class="footer-note text-center">
-          Watcho Time is an independent editorial site. Some links may be affiliate links;
-          see our <a href="{{ '/disclosure/' | relative_url }}">affiliate disclosure</a>.
-          We are not watchmakers or certified appraisers.
-        </p>
-        <p class="copyright text-muted text-center">
-          &copy; {{ site.time | date: '%Y' }} {{ site.author.name }} &middot; {{ site.short_title }}
-        </p>
-      </div>
+    <div class="footer-brand text-center">
+      <a class="footer-title" href="{{ '/' | relative_url }}">{{ site.short_title | default: site.title }}</a>
+      <p class="footer-tagline">{{ site.slogan }}</p>
     </div>
+
+    <nav class="footer-nav" aria-label="Footer">
+      <div class="footer-nav__group">
+        <h2 class="footer-nav__title">Explore</h2>
+        <ul class="footer-nav__list">
+          <li><a href="{{ '/start-here/' | relative_url }}">Start Here</a></li>
+          <li><a href="{{ '/blog/' | relative_url }}">Blog</a></li>
+          <li><a href="{{ '/guides/' | relative_url }}">Watch Guides</a></li>
+          <li><a href="{{ '/pre-owned/' | relative_url }}">Pre-Owned Buying</a></li>
+          <li><a href="{{ '/basics/' | relative_url }}">Watch Basics</a></li>
+        </ul>
+      </div>
+      <div class="footer-nav__group">
+        <h2 class="footer-nav__title">The Site</h2>
+        <ul class="footer-nav__list">
+          <li><a href="{{ '/about/' | relative_url }}">About</a></li>
+          <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+          <li><a href="{{ '/search/' | relative_url }}">Search</a></li>
+          <li><a href="{{ '/archive/' | relative_url }}">Archive</a></li>
+          <li><a href="{{ '/sitemap/' | relative_url }}">Sitemap</a></li>
+          <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+        </ul>
+      </div>
+      <div class="footer-nav__group">
+        <h2 class="footer-nav__title">Legal</h2>
+        <ul class="footer-nav__list">
+          <li><a href="{{ '/disclosure/' | relative_url }}">Affiliate Disclosure</a></li>
+          <li><a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a></li>
+          <li><a href="{{ '/terms/' | relative_url }}">Terms of Use</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <p class="footer-note text-center">
+      Watcho Time is an independent editorial site. Some links may be affiliate links;
+      see our <a href="{{ '/disclosure/' | relative_url }}">affiliate disclosure</a>.
+      We are not watchmakers or certified appraisers.
+    </p>
+    <p class="copyright text-muted text-center">
+      &copy; {{ site.time | date: '%Y' }} {{ site.author.name }} &middot; {{ site.short_title }}
+    </p>
   </div>
 
   <button id="toTop" class="to-top" type="button" aria-label="Back to top" title="Back to top" hidden>

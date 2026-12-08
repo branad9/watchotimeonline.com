@@ -1,0 +1,41 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# {{ site.short_title }}
+
+> {{ site.description }}
+
+Watcho Time is an independent editorial site about choosing, buying and caring for luxury watches. It does not sell watches and does not authenticate them. Content is written for beginners who want practical checks before spending money, new or pre-owned.
+
+## Start here
+
+- [Start Here]({{ site.url }}/start-here/): A staged path through the site for first-time buyers.
+- [Watch Guides]({{ site.url }}/guides/): Movements, case size, dials, straps and buying checklists.
+- [Pre-Owned Buying]({{ site.url }}/pre-owned/): Papers, service history, polishing and red flags.
+- [Watch Basics]({{ site.url }}/basics/): A plain-English glossary of watch terms.
+- [Blog]({{ site.url }}/blog/): The latest guides, five per page.
+- [Archive]({{ site.url }}/archive/): Every guide, grouped by year.
+- [Tags]({{ site.url }}/tags/): Every guide, grouped by topic.
+- [HTML sitemap]({{ site.url }}/sitemap/): Every page in one index.
+
+## Guides
+
+{% for post in site.posts -%}
+- [{{ post.title }}]({{ site.url }}{{ post.url }}): {{ post.description | default: post.subtitle | strip_html | normalize_whitespace | truncatewords: 26 }}
+{% endfor %}
+
+## About the site
+
+- [About Watcho Time]({{ site.url }}/about/): Who writes the site, why it exists and how it is funded.
+- [Contact]({{ site.url }}/contact/): Send a question or correction through the contact form.
+- [Affiliate Disclosure]({{ site.url }}/disclosure/): How affiliate links are used.
+- [Privacy Policy]({{ site.url }}/privacy/): What is collected and why.
+- [Terms of Use]({{ site.url }}/terms/): Terms for using the site.
+
+## Feeds and indexes
+
+- [RSS feed]({{ site.url }}/feed.xml)
+- [XML sitemap]({{ site.url }}/sitemap.xml)
+- [robots.txt]({{ site.url }}/robots.txt)

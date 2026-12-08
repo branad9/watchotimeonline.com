@@ -1,0 +1,52 @@
+---
+layout: page
+title: Sitemap
+subtitle: "Every page and guide on Watcho Time in one index."
+description: "A plain-text index of every Watcho Time page, guide and legal notice."
+permalink: /sitemap/
+---
+
+<p class="wt-intro">A plain-text index of the whole site. Use it when you want to reach a page directly rather than browse the blog. Search engines can use the <a href="{{ '/sitemap.xml' | relative_url }}">XML sitemap</a> instead.</p>
+
+<section class="wt-sitemap-section">
+  <h2>Start here</h2>
+  <ul class="wt-sitemap-list">
+    <li><a href="{{ '/start-here/' | relative_url }}">Start Here</a></li>
+    <li><a href="{{ '/guides/' | relative_url }}">Watch Guides</a></li>
+    <li><a href="{{ '/pre-owned/' | relative_url }}">Pre-Owned Buying</a></li>
+    <li><a href="{{ '/basics/' | relative_url }}">Watch Basics</a></li>
+  </ul>
+</section>
+
+<section class="wt-sitemap-section">
+  <h2>Blog</h2>
+  <ul class="wt-sitemap-list">
+    <li><a href="{{ '/blog/' | relative_url }}">Blog — latest guides</a></li>
+    {% for post in site.posts %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+    {% endfor %}
+    <li><a href="{{ '/archive/' | relative_url }}">Full archive by year</a></li>
+    <li><a href="{{ '/tags/' | relative_url }}">Browse by topic</a></li>
+  </ul>
+</section>
+
+<section class="wt-sitemap-section">
+  <h2>The Site</h2>
+  <ul class="wt-sitemap-list">
+    <li><a href="{{ '/' | relative_url }}">Home</a></li>
+    <li><a href="{{ '/about/' | relative_url }}">About Watcho Time</a></li>
+    <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+    <li><a href="{{ '/search/' | relative_url }}">Search</a></li>
+    <li><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></li>
+    <li><a href="{{ '/llms.txt' | relative_url }}">llms.txt</a></li>
+  </ul>
+</section>
+
+<section class="wt-sitemap-section">
+  <h2>Legal</h2>
+  <ul class="wt-sitemap-list">
+    <li><a href="{{ '/disclosure/' | relative_url }}">Affiliate Disclosure</a></li>
+    <li><a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a></li>
+    <li><a href="{{ '/terms/' | relative_url }}">Terms of Use</a></li>
+  </ul>
+</section>

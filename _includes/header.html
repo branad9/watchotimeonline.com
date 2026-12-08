@@ -1,3 +1,4 @@
+<!-- Hero -->
 {% assign date_format = site.date_format | default: "%B %-d, %Y" %}
 
 {% if page.cover-img or page.title %}
@@ -25,6 +26,7 @@
     <div class="row">
       <div class="col-xl-8 offset-xl-2 col-lg-10 offset-lg-1">
         <div class="{{ include.type }}-heading">
+          <span class="eyebrow">{% if include.type == "post" %}Journal{% else %}Independent watch guides{% endif %}</span>
           <h1>{% if page.title %}{{ page.title | strip_html }}{% else %}<br/>{% endif %}</h1>
           {% if page.subtitle %}
             {% if include.type == "page" %}
@@ -36,12 +38,15 @@
           {% endif %}
 
           {% if include.type == "post" %}
-            <span class="post-meta">By {{ page.author | default: site.author.name }} on {{ page.date | date: date_format }}</span>
+            <span class="post-meta">Posted on {{ page.date | date: date_format }}</span>
             {% if page.last-updated %}
               <span class="post-meta">
                 <span class="d-none d-md-inline middot">&middot;</span>
                 Last updated {{ page.last-updated | date: date_format }}
               </span>
+            {% endif %}
+            {% if page.readtime %}
+              {% include readtime.html %}
             {% endif %}
           {% endif %}
         </div>
@@ -56,6 +61,7 @@
     <div class="row">
       <div class="col-xl-8 offset-xl-2 col-lg-10 offset-lg-1">
         <div class="{{ include.type }}-heading">
+          <span class="eyebrow">{% if include.type == "post" %}Journal{% elsif page.url == "/" %}Independent watch guides{% else %}Watcho Time{% endif %}</span>
           <h1>{% if page.title %}{{ page.title | strip_html }}{% else %}<br/>{% endif %}</h1>
           {% if page.subtitle %}
             {% if include.type == "page" %}
@@ -67,14 +73,23 @@
           {% endif %}
 
           {% if include.type == "post" %}
-            <span class="post-meta">By {{ page.author | default: site.author.name }} on {{ page.date | date: date_format }}</span>
+            <span class="post-meta">Posted on {{ page.date | date: date_format }}</span>
             {% if page.last-updated %}
               <span class="post-meta">
                 <span class="d-none d-md-inline middot">&middot;</span>
                 Last updated {{ page.last-updated | date: date_format }}
               </span>
             {% endif %}
+            {% if page.readtime %}
+              {% include readtime.html %}
+            {% endif %}
           {% endif %}
+        </div>
+        <div class="hero-seal" aria-hidden="true">
+          <span class="hero-seal__monogram">WT</span>
+          <span class="hero-seal__line"></span>
+          <span class="hero-seal__caption">Watcho Time</span>
+          <span class="hero-seal__sub">Method before logo</span>
         </div>
       </div>
     </div>

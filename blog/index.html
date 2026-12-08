@@ -3,12 +3,12 @@ layout: page
 title: Blog
 subtitle: "Every Watcho Time guide, in one place."
 description: "All luxury watch guides, buying checklists and pre-owned advice on Watcho Time."
-permalink: /blog/
 ---
 
-{% if site.posts.size > 0 %}
+{% assign journal_posts = paginator.posts | default: site.posts %}
+{% if journal_posts.size > 0 %}
 <div class="wt-latest">
-  {% for post in site.posts %}
+  {% for post in journal_posts %}
   <article class="post-preview">
     <a href="{{ post.url | relative_url }}">
       <h2 class="post-title">{{ post.title }}</h2>
@@ -22,6 +22,37 @@ permalink: /blog/
   </article>
   {% endfor %}
 </div>
+
+{% if paginator and paginator.total_pages > 1 %}
+<nav class="wt-pager" aria-label="Blog pages">
+  {% if paginator.previous_page %}
+  <a class="wt-pager__step" rel="prev" href="{{ paginator.previous_page_path | relative_url }}">&larr; Prev</a>
+  {% else %}
+  <span class="wt-pager__step wt-pager__step--disabled" aria-disabled="true">&larr; Prev</span>
+  {% endif %}
+  <span class="wt-pager__pages">
+    {% for page in (1..paginator.total_pages) %}
+      {% if page == 1 %}
+        {% assign page_path = '/blog/' %}
+      {% else %}
+        {% assign page_path = site.paginate_path | replace: ':num', page %}
+      {% endif %}
+      {% if page == paginator.page %}
+      <span class="wt-pager__page is-current" aria-current="page">{{ page }}</span>
+      {% else %}
+      <a class="wt-pager__page" href="{{ page_path | relative_url }}" aria-label="Page {{ page }}">{{ page }}</a>
+      {% endif %}
+    {% endfor %}
+  </span>
+  {% if paginator.next_page %}
+  <a class="wt-pager__step" rel="next" href="{{ paginator.next_page_path | relative_url }}">Next &rarr;</a>
+  {% else %}
+  <span class="wt-pager__step wt-pager__step--disabled" aria-disabled="true">Next &rarr;</span>
+  {% endif %}
+</nav>
+{% endif %}
+
+<p class="wt-archive-link">Prefer the full list? <a href="{{ '/archive/' | relative_url }}">Browse the archive by year</a> or the <a href="{{ '/sitemap/' | relative_url }}">HTML sitemap</a>.</p>
 {% else %}
 <p class="wt-intro">The <a href="{{ '/start-here/' | relative_url }}">first guides</a> are on their way. Good watch writing means checking specifications, service intervals and real-world sizing rather than paraphrasing a press release.</p>
 <div class="wt-empty">

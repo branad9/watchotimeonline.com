@@ -1,0 +1,26 @@
+---
+layout: page
+title: Tags
+subtitle: "Every guide, grouped by topic."
+description: "Browse Watcho Time guides by topic, from movements and sizing to servicing and water resistance."
+permalink: /tags/
+---
+
+<p class="wt-intro">Every guide on the site, grouped by the topics it covers. If you are not sure where to start, the <a href="{{ '/start-here/' | relative_url }}">Start Here path</a> puts the guides in a sensible order.</p>
+
+{% assign sorted_tags = site.tags | sort %}
+{% for tag in sorted_tags %}
+<section class="wt-tag-group" id="{{ tag[0] }}">
+  <h2 class="wt-tag-group__title">{{ tag[0] }} <span>{{ tag[1].size }}</span></h2>
+  <ul class="wt-tag-list">
+    {% for post in tag[1] %}
+    <li>
+      <span class="wt-tag-list__date">{{ post.date | date: "%b %-d, %Y" }}</span>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+
+<p class="wt-archive-footer">Prefer a single chronological list? Use the <a href="{{ '/archive/' | relative_url }}">archive</a> or the <a href="{{ '/sitemap/' | relative_url }}">HTML sitemap</a>.</p>
