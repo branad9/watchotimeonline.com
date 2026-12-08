@@ -31,18 +31,30 @@ description: "All luxury watch guides, buying checklists and pre-owned advice on
   <span class="wt-pager__step wt-pager__step--disabled" aria-disabled="true">&larr; Prev</span>
   {% endif %}
   <span class="wt-pager__pages">
-    {% for page in (1..paginator.total_pages) %}
-      {% if page == 1 %}
-        {% assign page_path = '/blog/' %}
-      {% else %}
-        {% assign page_path = site.paginate_path | replace: ':num', page %}
+    {% assign total_pages = paginator.total_pages %}
+    {% assign current_page = paginator.page %}
+    {% if total_pages <= 7 %}
+      {% for number in (1..total_pages) %}
+        {% include pager-page.html number=number current=current_page %}
+      {% endfor %}
+    {% else %}
+      {% include pager-page.html number=1 current=current_page %}
+      {% assign window_start = current_page | minus: 1 %}
+      {% assign window_end = current_page | plus: 1 %}
+      {% assign last_inner = total_pages | minus: 1 %}
+      {% if window_start < 2 %}{% assign window_start = 2 %}{% endif %}
+      {% if window_end > last_inner %}{% assign window_end = last_inner %}{% endif %}
+      {% if window_start > 2 %}
+      <span class="wt-pager__gap" aria-hidden="true">&hellip;</span>
       {% endif %}
-      {% if page == paginator.page %}
-      <span class="wt-pager__page is-current" aria-current="page">{{ page }}</span>
-      {% else %}
-      <a class="wt-pager__page" href="{{ page_path | relative_url }}" aria-label="Page {{ page }}">{{ page }}</a>
+      {% for number in (window_start..window_end) %}
+        {% include pager-page.html number=number current=current_page %}
+      {% endfor %}
+      {% if window_end < last_inner %}
+      <span class="wt-pager__gap" aria-hidden="true">&hellip;</span>
       {% endif %}
-    {% endfor %}
+      {% include pager-page.html number=total_pages current=current_page %}
+    {% endif %}
   </span>
   {% if paginator.next_page %}
   <a class="wt-pager__step" rel="next" href="{{ paginator.next_page_path | relative_url }}">Next &rarr;</a>

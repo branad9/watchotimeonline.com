@@ -677,6 +677,7 @@ body:has(.wt-method) .intro-header.no-img .page-heading h1 {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: 1rem;
   margin: 2.2rem 0 0;
   padding-top: 1.5rem;
@@ -707,7 +708,18 @@ body:has(.wt-method) .intro-header.no-img .page-heading h1 {
 
 .wt-pager__pages {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 0.3rem;
+}
+
+.wt-pager__gap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 36px;
+  color: var(--wt-muted);
 }
 
 .wt-pager__page {

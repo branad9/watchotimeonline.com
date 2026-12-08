@@ -1,0 +1,12 @@
+{% assign page_number = include.number %}
+{% assign current_number = include.current %}
+{% if page_number == 1 %}
+  {% assign page_path = '/blog/' %}
+{% else %}
+  {% assign page_path = site.paginate_path | replace: ':num', page_number %}
+{% endif %}
+{% if page_number == current_number %}
+<span class="wt-pager__page is-current" aria-current="page">{{ page_number }}</span>
+{% else %}
+<a class="wt-pager__page" href="{{ page_path | relative_url }}" aria-label="Page {{ page_number }}">{{ page_number }}</a>
+{% endif %}
