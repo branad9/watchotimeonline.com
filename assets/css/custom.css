@@ -1127,19 +1127,47 @@ body:has(.wt-method) .intro-header.no-img .page-heading h1 {
   border-collapse: collapse;
 }
 
-.blog-post th,
-.blog-post td {
+/* Beautiful Jekyll paints every row white (#fff / #f8f8f8) with #ccc
+   borders. Those rules outrank a plain .blog-post td selector, so in dark
+   mode the body text stayed light-on-white. Re-assert the theme palette
+   with selectors specific enough to win. */
+.blog-post table tr,
+.blog-post table tr:nth-child(2n) {
+  background-color: transparent;
+}
+
+.blog-post table tr:nth-child(2n) {
+  background-color: var(--wt-surface);
+}
+
+.blog-post table tr th,
+.blog-post table tr td {
   padding: 0.75rem 0.85rem;
+  border: 0;
   border-bottom: 1px solid var(--wt-line);
   text-align: left;
   vertical-align: top;
 }
 
-.blog-post th {
+.blog-post table tr th {
+  border-top: 1px solid var(--wt-line);
+}
+
+.blog-post table th {
   background: var(--wt-surface-2);
+  color: var(--wt-ink);
   font-size: 0.62rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
+}
+
+@media (max-width: 767px) {
+  .blog-post table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
 }
 
 .wt-disclosure {

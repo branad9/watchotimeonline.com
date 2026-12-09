@@ -50,7 +50,7 @@ A manual watch is also mechanical, but it has no rotor. You wind it yourself by 
 
 ## Side-by-side comparison
 
-| | Quartz | Automatic | Manual |
+| Feature | Quartz | Automatic | Manual |
 |---|---|---|---|
 | Power | Battery | Wrist motion | Winding by hand |
 | Accuracy | Very high | Moderate | Moderate |
