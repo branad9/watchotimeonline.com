@@ -1,0 +1,40 @@
+{{- $p := .paginator -}}
+{{- if gt $p.TotalPages 1 -}}
+<nav class="wt-pager" aria-label="Blog pages">
+  {{- if $p.HasPrev -}}
+  <a class="wt-pager__step" rel="prev" href="{{ $p.Prev.URL }}">&larr; Prev</a>
+  {{- else -}}
+  <span class="wt-pager__step wt-pager__step--disabled" aria-disabled="true">&larr; Prev</span>
+  {{- end -}}
+  <span class="wt-pager__pages">
+    {{- $total := $p.TotalPages -}}
+    {{- $current := $p.PageNumber -}}
+    {{- $windowStart := sub $current 1 -}}
+    {{- $windowEnd := add $current 1 -}}
+    {{- $lastInner := sub $total 1 -}}
+    {{- if lt $windowStart 2 }}{{ $windowStart = 2 }}{{ end -}}
+    {{- if gt $windowEnd $lastInner }}{{ $windowEnd = $lastInner }}{{ end -}}
+    {{- if le $total 7 -}}
+      {{- range $p.Pagers -}}
+        {{- if eq .PageNumber $current -}}<span class="wt-pager__page is-current" aria-current="page">{{ .PageNumber }}</span>{{- else -}}<a class="wt-pager__page" href="{{ .URL }}" aria-label="Page {{ .PageNumber }}">{{ .PageNumber }}</a>{{- end -}}
+      {{- end -}}
+    {{- else -}}
+      {{- with index $p.Pagers 0 }}{{ if eq .PageNumber $current }}<span class="wt-pager__page is-current" aria-current="page">1</span>{{ else }}<a class="wt-pager__page" href="{{ .URL }}" aria-label="Page 1">1</a>{{ end }}{{ end -}}
+      {{- if gt $windowStart 2 }}<span class="wt-pager__gap" aria-hidden="true">&hellip;</span>{{ end -}}
+      {{- range $p.Pagers -}}
+        {{- if and (ge .PageNumber $windowStart) (le .PageNumber $windowEnd) -}}
+          {{- if eq .PageNumber $current -}}<span class="wt-pager__page is-current" aria-current="page">{{ .PageNumber }}</span>{{- else -}}<a class="wt-pager__page" href="{{ .URL }}" aria-label="Page {{ .PageNumber }}">{{ .PageNumber }}</a>{{- end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- if lt $windowEnd $lastInner }}<span class="wt-pager__gap" aria-hidden="true">&hellip;</span>{{ end -}}
+      {{- $last := index $p.Pagers (sub $total 1) -}}
+      {{- if eq $last.PageNumber $current -}}<span class="wt-pager__page is-current" aria-current="page">{{ $last.PageNumber }}</span>{{- else -}}<a class="wt-pager__page" href="{{ $last.URL }}" aria-label="Page {{ $last.PageNumber }}">{{ $last.PageNumber }}</a>{{- end -}}
+    {{- end -}}
+  </span>
+  {{- if $p.HasNext -}}
+  <a class="wt-pager__step" rel="next" href="{{ $p.Next.URL }}">Next &rarr;</a>
+  {{- else -}}
+  <span class="wt-pager__step wt-pager__step--disabled" aria-disabled="true">Next &rarr;</span>
+  {{- end -}}
+</nav>
+{{- end -}}

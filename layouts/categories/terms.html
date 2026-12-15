@@ -1,0 +1,24 @@
+{{ define "main" }}
+{{ partial "header.html" (dict "Title" "Tags" "Params" (dict "subtitle" "Every guide, grouped by topic.") "Description" "Browse Watcho Time guides by topic." "IsHome" false "Section" .Section "TypeLabel" "page" "Date" .Date "Permalink" .Permalink "RelPermalink" .RelPermalink "Site" site "WordCount" .WordCount) }}
+<div class=" container-md " role="main">
+  <div class="row">
+    <div class=" col-xl-8 offset-xl-2 col-lg-10 offset-lg-1 ">
+      <p class="wt-intro">Every guide on the site, grouped by the topics it covers. If you are not sure where to start, the <a href="{{ "/start-here/" | relURL }}">Start Here path</a> puts the guides in a sensible order.</p>
+      {{- range .Data.Terms.Alphabetical }}
+      <section class="wt-tag-group" id="{{ .Page.Title | urlize }}">
+        <h2 class="wt-tag-group__title">{{ .Page.Title }} <span>{{ .Count }}</span></h2>
+        <ul class="wt-tag-list">
+          {{- range .Pages.ByDate.Reverse }}
+          <li>
+            <span class="wt-tag-list__date">{{ .Date.Format "Jan 2, 2006" }}</span>
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+          </li>
+          {{- end }}
+        </ul>
+      </section>
+      {{- end }}
+      <p class="wt-archive-footer">Prefer a single chronological list? Use the <a href="{{ "/archive/" | relURL }}">archive</a> or the <a href="{{ "/sitemap/" | relURL }}">HTML sitemap</a>.</p>
+    </div>
+  </div>
+</div>
+{{ end }}

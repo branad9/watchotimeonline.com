@@ -1,0 +1,69 @@
+baseURL = "https://watchotimeonline.com/"
+title = "Watcho Time | Luxury Watch Guides & Buying Tips"
+defaultContentLanguage = "en"
+buildFuture = false
+uglyURLs = false
+disableKinds = []
+
+[pagination]
+  pagerSize = 5
+  path = "page"
+
+[permalinks.page]
+  posts = "/blog/:slug/"
+
+[permalinks.section]
+  posts = "/blog/"
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[params]
+  short_title = "Watcho Time"
+  description = "Beginner-friendly luxury watch guides, buying checklists and pre-owned watch tips. Learn how to choose a watch you will love and wear for years."
+  slogan = "Know your watch before you buy it."
+  keywords = "luxury watch buying guide, pre-owned luxury watches, automatic vs quartz watches, watch buying tips for beginners, watch care and maintenance, how to buy a pre-owned watch"
+  lead_endpoint = "https://docs.google.com/forms/d/e/1FAIpQLSc1iahrhsAxuATlMJTUrY842G5fYnlvJljyTKQDX_ANl1DhVQ/formResponse"
+  logo = "/assets/img/og-default.png"
+  rssDescription = "Beginner-friendly luxury watch guides, buying checklists and pre-owned watch tips."
+
+  [params.author]
+    name = "Arvind Sharma"
+    bio = "Arvind Sharma is a Mumbai-based software developer with a methodical approach to research. Watcho Time brings that approach to luxury watches, with beginner-friendly buying guides and pre-owned checklists."
+    location = "Mumbai, India"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON", "ROBOTS", "LLMS"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML"]
+  term = ["HTML"]
+  page = ["HTML"]
+
+[outputFormats.RSS]
+  mediaType = "application/rss+xml"
+  baseName = "feed"
+
+[outputFormats.JSON]
+  mediaType = "application/json"
+  baseName = "search"
+  isPlainText = true
+  notAlternative = true
+
+[outputFormats.ROBOTS]
+  mediaType = "text/plain"
+  baseName = "robots"
+  isPlainText = true
+  notAlternative = true
+
+[outputFormats.LLMS]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[sitemap]
+  filename = "sitemap.xml"

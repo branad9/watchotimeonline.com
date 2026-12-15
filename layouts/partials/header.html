@@ -1,0 +1,40 @@
+{{- $type := .TypeLabel | default "page" -}}
+{{- $title := .Title | default site.Title -}}
+{{- $subtitle := .Params.subtitle -}}
+{{- $desc := .Description -}}
+<header class="header-section">
+  <div class="intro-header no-img">
+    <div class="container-md">
+      <div class="row">
+        <div class="col-xl-8 offset-xl-2 col-lg-10 offset-lg-1">
+          <div class="{{ $type }}-heading">
+            <span class="eyebrow">{{ if eq $type "post" }}Journal{{ else if .IsHome }}Independent watch guides{{ else }}Watcho Time{{ end }}</span>
+            <h1>{{ $title }}</h1>
+            {{- if $subtitle -}}
+              {{- if eq $type "page" -}}
+                <hr class="small">
+                <span class="{{ $type }}-subheading">{{ $subtitle }}</span>
+              {{- else -}}
+                <h2 class="{{ $type }}-subheading">{{ $subtitle }}</h2>
+              {{- end -}}
+            {{- end -}}
+            {{- if eq $type "post" -}}
+              <span class="post-meta">Posted on {{ .Date.Format "January 2, 2006" }}</span>
+              {{- $lu := index .Params "last-updated" | default .Params.last_updated -}}
+              {{- with $lu }}
+              <span class="post-meta"><span class="d-none d-md-inline middot">&middot;</span> Last updated {{ (time .).Format "January 2, 2006" }}</span>
+              {{- end }}
+              {{- if .Params.readtime }}{{ partial "readtime.html" . }}{{ end -}}
+            {{- end -}}
+          </div>
+          <div class="hero-seal" aria-hidden="true">
+            <span class="hero-seal__monogram">WT</span>
+            <span class="hero-seal__line"></span>
+            <span class="hero-seal__caption">Watcho Time</span>
+            <span class="hero-seal__sub">Method before logo</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>

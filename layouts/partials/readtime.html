@@ -1,0 +1,4 @@
+{{- $words := .WordCount -}}
+{{- $mins := div (add $words 199) 200 -}}
+{{- if lt $mins 1 }}{{ $mins = 1 }}{{ end -}}
+<span class="post-meta"><span class="d-none d-md-inline middot">&middot;</span> {{ $mins }} min read</span>

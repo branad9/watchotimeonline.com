@@ -1,0 +1,103 @@
+{{- $title := site.Title -}}
+{{- if .IsHome -}}
+  {{- $title = site.Title -}}
+{{- else if and (eq .Section "posts") (eq .Kind "section") -}}
+  {{- $title = printf "%s | %s" .Title (site.Params.short_title | default site.Title) -}}
+  {{- with .Paginator }}{{ if gt .PageNumber 1 }}{{ $title = printf "%s - Page %d | %s" $.Title .PageNumber (site.Params.short_title | default site.Title) }}{{ end }}{{ end -}}
+{{- else if .Title -}}
+  {{- $title = printf "%s | %s" .Title (site.Params.short_title | default site.Title) -}}
+{{- end -}}
+{{- $desc := .Description | default site.Params.description -}}
+{{- $img := .Params.share_img | default .Params.image | default site.Params.logo | absURL -}}
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="theme-storage-key" content="wt-theme">
+  <meta name="search-index" content="{{ "search.json" | relURL }}">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('wt-theme');
+        var dark = stored === 'dark' || (!stored && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (dark) document.documentElement.setAttribute('data-theme', 'dark');
+      } catch (e) {}
+    })();
+  </script>
+  <title>{{ $title }}</title>
+  <meta name="description" content="{{ $desc }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta name="author" content="{{ site.Params.author.name }}">
+  <meta name="keywords" content="{{ with .Params.keywords }}{{ . }}{{ else }}{{ site.Params.keywords }}{{ end }}">
+
+  <meta property="og:site_name" content="{{ site.Title }}">
+  <meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
+  <meta property="og:description" content="{{ $desc }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:type" content="{{ if and .IsPage (eq .Section "posts") }}article{{ else }}website{{ end }}">
+  <meta property="og:image" content="{{ $img }}">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
+  <meta name="twitter:description" content="{{ $desc }}">
+  <meta name="twitter:image" content="{{ $img }}">
+
+  {{ with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .RelPermalink }}">{{ end }}
+  <meta name="theme-color" content="#0d1b2a" data-light="#0d1b2a" data-dark="#050b12">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+  <link rel="stylesheet" href="{{ "assets/css/bootstrap-social.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "assets/css/beautifuljekyll.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "assets/css/pygment_highlights.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "assets/css/custom.css" | relURL }}">
+  <link rel="icon" type="image/svg+xml" href="{{ "assets/img/favicon.svg" | relURL }}">
+
+  {{- if .IsHome -}}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": {{ site.Title }},
+    "url": {{ site.BaseURL }},
+    "description": {{ site.Params.description }},
+    "publisher": {
+      "@type": "Organization",
+      "name": {{ site.Params.short_title | default site.Title }},
+      "logo": { "@type": "ImageObject", "url": {{ site.Params.logo | absURL }} }
+    }
+  }
+  </script>
+  {{- else if and .IsPage (eq .Section "posts") -}}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": {{ .Title }},
+    "description": {{ $desc }},
+    "url": {{ .Permalink }},
+    "datePublished": {{ .Date.Format "2006-01-02T15:04:05Z07:00" }},
+    "dateModified": {{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }},
+    "author": { "@type": "Person", "name": {{ .Params.author | default site.Params.author.name }} },
+    "publisher": {
+      "@type": "Organization",
+      "name": {{ site.Params.short_title | default site.Title }},
+      "logo": { "@type": "ImageObject", "url": {{ site.Params.logo | absURL }} }
+    },
+    "mainEntityOfPage": {{ .Permalink }}
+  }
+  </script>
+  {{- else -}}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": {{ .Title }},
+    "description": {{ $desc }},
+    "url": {{ .Permalink }}
+  }
+  </script>
+  {{- end -}}
+</head>
+

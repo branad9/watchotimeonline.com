@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{- $type := "page" -}}
+{{ partial "header.html" (dict "Title" .Title "Params" .Params "Description" .Description "IsHome" .IsHome "Section" .Section "TypeLabel" $type "Date" .Date "Permalink" .Permalink "RelPermalink" .RelPermalink "Site" site "WordCount" .WordCount) }}
+<div class=" container-md " role="main">
+  <div class="row">
+    <div class=" col-xl-8 offset-xl-2 col-lg-10 offset-lg-1 ">
+      {{ .Content }}
+    </div>
+  </div>
+</div>
+{{ end }}

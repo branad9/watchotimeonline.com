@@ -1,0 +1,20 @@
+{{ define "main" }}
+{{ partial "header.html" (dict "Title" "Page not found" "Params" (dict "subtitle" "That page does not exist.") "Description" "That page does not exist. Here are some useful places to start." "IsHome" false "Section" "" "TypeLabel" "page" "Date" now "Permalink" .Permalink "RelPermalink" .RelPermalink "Site" site "WordCount" 0) }}
+<div class=" container-md " role="main">
+  <div class="row">
+    <div class=" col-xl-8 offset-xl-2 col-lg-10 offset-lg-1 ">
+      <p class="wt-intro">The page you were looking for has moved or never existed. The useful parts of the site are easy to find.</p>
+      <div class="wt-empty">
+        <ul>
+          <li><a href="{{ "/" | relURL }}">Home</a> - start here.</li>
+          <li><a href="{{ "/guides/" | relURL }}">Watch Guides</a> - movements, sizing and buying checklists.</li>
+          <li><a href="{{ "/pre-owned/" | relURL }}">Pre-Owned Buying</a> - paperwork, service history and red flags.</li>
+          <li><a href="{{ "/basics/" | relURL }}">Watch Basics</a> - the glossary.</li>
+          <li><a href="{{ "/blog/" | relURL }}">Blog</a> - every guide in one place.</li>
+          <li><a href="{{ "/contact/" | relURL }}">Contact</a> - report a broken link or ask a question.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+{{ end }}

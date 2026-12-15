@@ -1,0 +1,26 @@
+{{ define "main" }}
+{{ partial "header.html" (dict "Title" .Title "Params" .Params "Description" .Description "IsHome" false "Section" .Section "TypeLabel" "page" "Date" .Date "Permalink" .Permalink "RelPermalink" .RelPermalink "Site" site "WordCount" .WordCount) }}
+<div class=" container-md " role="main">
+  <div class="row">
+    <div class=" col-xl-8 offset-xl-2 col-lg-10 offset-lg-1 ">
+      <p class="wt-intro">The complete index of everything published here, newest first. If you prefer a shorter feed, the <a href="{{ "/blog/" | relURL }}">blog</a> shows five recent entries at a time; this page holds the full list.</p>
+      {{- range (where site.RegularPages "Section" "posts").GroupByDate "2006" }}
+      <section class="wt-archive-year">
+        <h2 class="wt-archive-year__title">{{ .Key }}</h2>
+        <ul class="wt-archive-list">
+          {{- range .Pages }}
+          <li>
+            <span class="wt-archive-list__date">{{ .Date.Format "Jan 2" }}</span>
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            {{- $sub := .Description | default .Params.subtitle -}}
+            {{- with $sub }}<span class="wt-archive-list__sub">{{ . | plainify | truncate 120 }}</span>{{ end -}}
+          </li>
+          {{- end }}
+        </ul>
+      </section>
+      {{- end }}
+      <p class="wt-archive-footer">Looking for a particular page rather than a post? Use the <a href="{{ "/tags/" | relURL }}">topic index</a>, the <a href="{{ "/sitemap/" | relURL }}">HTML sitemap</a> or the <a href="{{ "/search/" | relURL }}">search page</a>.</p>
+    </div>
+  </div>
+</div>
+{{ end }}

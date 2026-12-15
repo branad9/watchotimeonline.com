@@ -1,0 +1,22 @@
+{{- $posts := first 4 (where site.RegularPages "Section" "posts") -}}
+{{- if gt (len $posts) 0 -}}
+<h2 class="wt-section-title">Latest guides</h2>
+<div class="wt-latest">
+  {{- range $posts }}
+  <article class="post-preview">
+    <a href="{{ .RelPermalink }}">
+      <h2 class="post-title">{{ .Title }}</h2>
+      {{ with .Params.subtitle }}<h3 class="post-subtitle">{{ . }}</h3>{{ else }}<h3 class="post-subtitle">{{ .Summary | plainify | truncate 110 }}</h3>{{ end }}
+    </a>
+    <p class="post-meta">By {{ .Params.author | default site.Params.author.name }} on {{ .Date.Format "January 2, 2006" }}</p>
+  </article>
+  {{- end }}
+  <p><a href="{{ "/blog/" | relURL }}">Read all guides &rarr;</a></p>
+</div>
+{{- else -}}
+<h2 class="wt-section-title">Latest guides</h2>
+<div class="wt-empty">
+  <p>The first in-depth guides are being researched and written. Watch advice ages badly when it repeats marketing copy, so each piece takes a little longer.</p>
+  <p>In the meantime, the three sections above cover the essentials. You can also <a href="{{ "/feed.xml" | relURL }}">subscribe to the RSS feed</a> for new guides.</p>
+</div>
+{{- end -}}

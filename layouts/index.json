@@ -1,0 +1,10 @@
+{{- $pages := slice -}}
+{{- range site.RegularPages -}}
+  {{- if and (ne .RelPermalink "/404.html") (ne .RelPermalink "/search/") (ne .RelPermalink "/thanks/") -}}
+    {{- $kind := "Page" -}}
+    {{- if eq .Section "posts" -}}{{- $kind = "Post" -}}{{- end -}}
+    {{- $desc := .Description | default .Params.subtitle | default (.Summary | plainify) -}}
+    {{- $pages = $pages | append (dict "title" .Title "url" .RelPermalink "kind" $kind "description" ($desc | plainify | htmlUnescape | truncate 220) "content" (.Plain | htmlUnescape | truncate 1200)) -}}
+  {{- end -}}
+{{- end -}}
+{{- $pages | jsonify -}}

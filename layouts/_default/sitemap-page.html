@@ -1,0 +1,53 @@
+{{ define "main" }}
+{{ partial "header.html" (dict "Title" .Title "Params" .Params "Description" .Description "IsHome" false "Section" .Section "TypeLabel" "page" "Date" .Date "Permalink" .Permalink "RelPermalink" .RelPermalink "Site" site "WordCount" .WordCount) }}
+<div class=" container-md " role="main">
+  <div class="row">
+    <div class=" col-xl-8 offset-xl-2 col-lg-10 offset-lg-1 ">
+      <p class="wt-intro">A plain-text index of the whole site. Use it when you want to reach a page directly rather than browse the blog. Search engines can use the <a href="{{ "/sitemap.xml" | relURL }}">XML sitemap</a> instead.</p>
+
+      <section class="wt-sitemap-section">
+        <h2>Start here</h2>
+        <ul class="wt-sitemap-list">
+          <li><a href="{{ "/start-here/" | relURL }}">Start Here</a></li>
+          <li><a href="{{ "/guides/" | relURL }}">Watch Guides</a></li>
+          <li><a href="{{ "/pre-owned/" | relURL }}">Pre-Owned Buying</a></li>
+          <li><a href="{{ "/basics/" | relURL }}">Watch Basics</a></li>
+        </ul>
+      </section>
+
+      <section class="wt-sitemap-section">
+        <h2>Blog</h2>
+        <ul class="wt-sitemap-list">
+          <li><a href="{{ "/blog/" | relURL }}">Blog - latest guides</a></li>
+          {{- range (where site.RegularPages "Section" "posts") }}
+          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+          {{- end }}
+          <li><a href="{{ "/archive/" | relURL }}">Full archive by year</a></li>
+          <li><a href="{{ "/tags/" | relURL }}">Browse by topic</a></li>
+        </ul>
+      </section>
+
+      <section class="wt-sitemap-section">
+        <h2>The Site</h2>
+        <ul class="wt-sitemap-list">
+          <li><a href="{{ "/" | relURL }}">Home</a></li>
+          <li><a href="{{ "/about/" | relURL }}">About Watcho Time</a></li>
+          <li><a href="{{ "/contact/" | relURL }}">Contact</a></li>
+          <li><a href="{{ "/search/" | relURL }}">Search</a></li>
+          <li><a href="{{ "/feed.xml" | relURL }}">RSS feed</a></li>
+          <li><a href="{{ "/llms.txt" | relURL }}">llms.txt</a></li>
+        </ul>
+      </section>
+
+      <section class="wt-sitemap-section">
+        <h2>Legal</h2>
+        <ul class="wt-sitemap-list">
+          <li><a href="{{ "/disclosure/" | relURL }}">Affiliate Disclosure</a></li>
+          <li><a href="{{ "/privacy/" | relURL }}">Privacy Policy</a></li>
+          <li><a href="{{ "/terms/" | relURL }}">Terms of Use</a></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</div>
+{{ end }}

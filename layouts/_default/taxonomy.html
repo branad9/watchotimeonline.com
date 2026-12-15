@@ -1,0 +1,20 @@
+{{ define "main" }}
+{{- $subtitle := printf "Guides tagged %q." .Title -}}
+{{- $desc := printf "Posts tagged %s." .Title -}}
+{{ partial "header.html" (dict "Title" .Title "Params" (dict "subtitle" $subtitle) "Description" $desc "IsHome" false "Section" .Section "TypeLabel" "page" "Date" .Date "Permalink" .Permalink "RelPermalink" .RelPermalink "Site" site "WordCount" .WordCount) }}
+<div class=" container-md " role="main">
+  <div class="row">
+    <div class=" col-xl-8 offset-xl-2 col-lg-10 offset-lg-1 ">
+      <p class="wt-intro">Guides tagged <strong>{{ .Title }}</strong>. You can also browse <a href="{{ "/tags/" | relURL }}">all topics</a>.</p>
+      <ul class="wt-tag-list">
+        {{- range .Pages.ByDate.Reverse }}
+        <li>
+          <span class="wt-tag-list__date">{{ .Date.Format "Jan 2, 2006" }}</span>
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </li>
+        {{- end }}
+      </ul>
+    </div>
+  </div>
+</div>
+{{ end }}

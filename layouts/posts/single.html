@@ -1,0 +1,35 @@
+{{ define "main" }}
+{{- $type := "post" -}}
+{{ partial "header.html" (dict "Title" .Title "Params" .Params "Description" .Description "IsHome" .IsHome "Section" .Section "TypeLabel" $type "Date" .Date "Lastmod" .Lastmod "Permalink" .Permalink "RelPermalink" .RelPermalink "Site" site "WordCount" .WordCount) }}
+<div class=" container-md " role="main">
+  <div class="row">
+    <div class=" col-xl-8 offset-xl-2 col-lg-10 offset-lg-1 ">
+      <article class="blog-post">
+        {{ .Content }}
+      </article>
+
+      {{- if .Params.tags }}
+      <div class="blog-tags">
+        <span>Tags:</span>
+        {{- range .Params.tags }}
+          <a href="{{ (printf "/tags/%s/" (. | urlize)) | relURL }}">{{ . }}</a>
+        {{- end }}
+      </div>
+      {{- end }}
+
+      <ul class="pagination blog-pager">
+        {{- with .PrevInSection }}
+        <li class="page-item previous">
+          <a class="page-link" href="{{ .RelPermalink }}" data-toggle="tooltip" data-placement="top" title="{{ .Title }}">&larr; Previous Post</a>
+        </li>
+        {{- end }}
+        {{- with .NextInSection }}
+        <li class="page-item next">
+          <a class="page-link" href="{{ .RelPermalink }}" data-toggle="tooltip" data-placement="top" title="{{ .Title }}">Next Post &rarr;</a>
+        </li>
+        {{- end }}
+      </ul>
+    </div>
+  </div>
+</div>
+{{ end }}
