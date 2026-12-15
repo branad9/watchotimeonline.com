@@ -1,5 +1,5 @@
 /* -------------------------------------------------------------------------
-   Watcho Time — "Aurum" layer on top of Beautiful Jekyll
+   Watcho Time â€” "Aurum" layer on top of Beautiful Jekyll
    Midnight ink, champagne gold, warm paper and fine watchmaker details.
    ------------------------------------------------------------------------- */
 
@@ -144,7 +144,7 @@ blockquote {
 }
 
 .navbar-custom .navbar-brand::before {
-  content: "◆";
+  content: "â—†";
   display: inline-block;
   margin-right: 10px;
   font-size: 7px;
@@ -185,6 +185,16 @@ blockquote {
 
 .navbar-custom .navbar-nav .nav-link:hover::after,
 .navbar-custom .navbar-nav .nav-link:focus::after {
+  transform: scaleX(1);
+}
+
+.navbar-custom .navbar-nav .nav-link.active,
+.navbar-custom .navbar-nav .nav-item.active .nav-link {
+  color: var(--wt-gold-soft);
+}
+
+.navbar-custom .navbar-nav .nav-link.active::after,
+.navbar-custom .navbar-nav .nav-item.active .nav-link::after {
   transform: scaleX(1);
 }
 
@@ -428,14 +438,18 @@ body:has(.wt-method) .intro-header.no-img .page-heading h1 {
   position: absolute;
   top: 50%;
   right: 5vw;
-  display: grid;
-  place-items: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
   width: 214px;
   height: 214px;
   border: 1px solid rgba(200, 164, 92, 0.4);
   border-radius: 50%;
   background: radial-gradient(circle, rgba(200, 164, 92, 0.15), transparent 68%);
   transform: translateY(-50%);
+  text-align: center;
 }
 
 .hero-seal::before,
@@ -457,10 +471,11 @@ body:has(.wt-method) .intro-header.no-img .page-heading h1 {
 }
 
 .hero-seal__monogram {
+  display: block;
   font-family: "Newsreader", Georgia, serif;
   font-size: 3.1rem;
   font-weight: 500;
-  line-height: 0.8;
+  line-height: 0.85;
   letter-spacing: -0.03em;
   color: var(--wt-gold-soft);
 }
@@ -468,24 +483,18 @@ body:has(.wt-method) .intro-header.no-img .page-heading h1 {
 .hero-seal__line {
   width: 36px;
   height: 1px;
-  margin: 14px 0 10px;
+  margin: 0;
   background: rgba(200, 164, 92, 0.55);
 }
 
 .hero-seal__caption {
+  display: block;
   font-size: 0.52rem;
   font-weight: 700;
-  letter-spacing: 0.26em;
+  line-height: 1.6;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
   color: rgba(248, 241, 228, 0.8);
-}
-
-.hero-seal__sub {
-  margin-top: 4px;
-  font-family: "Newsreader", Georgia, serif;
-  font-size: 0.78rem;
-  font-style: italic;
-  color: rgba(236, 216, 169, 0.6);
 }
 
 /* At desktop widths the seal is shown, so give the hero copy the full
@@ -563,7 +572,7 @@ body:has(.wt-method) .intro-header.no-img .page-heading h1 {
 }
 
 .wt-card::after {
-  content: "→";
+  content: "â†’";
   position: absolute;
   right: 1.35rem;
   bottom: 1.1rem;
@@ -1758,3 +1767,5 @@ html[data-theme="dark"] .navbar-custom {
     bottom: 16px;
   }
 }
+
+

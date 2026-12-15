@@ -25,8 +25,13 @@
 - Confirmed key outputs exist in `public/`: index, blog, blog/page/2, sample post URL, tags, search.json, feed.xml, sitemap.xml, robots.txt, llms.txt, 404.html, thanks, CNAME, Google verification file.
 
 ## Notes / follow-ups
-- Jekyll source files still exist in the repo (not deleted yet): `_config.yml`, `_layouts/`, `_includes/`, `_posts/`, `blog/`, section folders, `Gemfile`, etc. Remove after you confirm deploy/parity.
+- Removed old Jekyll source/build files and folders (`_config.yml`, `_layouts/`, `_includes/`, `_posts/`, `_site`, `.jekyll-cache`, `Gemfile`, old root/section page files, generated `search.json`/`llms.txt`/`robots.txt` sources, etc.). Hugo source/build remains.
 - Theme was Beautiful Jekyll remote theme; Hugo port uses local templates + copied Beautiful Jekyll CSS/JS + existing custom CSS/JS for parity (not a remote-theme dependency).
 - `status.md` and `layouts/partials/head.html` had UTF-8 BOM; removed (BOM-safe). Workflow pinned to Hugo 0.172.0.
 - Tags are generated at `/tags/` (taxonomy list) and per-tag pages under `/tags/<tag>/`.
 - No commit/push performed.
+
+## UI fixes (2026-12-15)
+- Fixed top navbar active item fading/blending: added explicit active styles for `.navbar-custom .navbar-nav .nav-link.active` in `static/assets/css/custom.css` (and synced `assets/css/custom.css`). Nav template already emitted active/aria-current classes.
+- Fixed hero seal: removed "Method before logo" line from `layouts/partials/header.html`; centered/aligned seal contents with flex layout and adjusted spacing in `static/assets/css/custom.css`.
+- Rebuilt Hugo after fixes; verified generated HTML has active nav class on current page and no `hero-seal__sub`/"Method before logo" text.
