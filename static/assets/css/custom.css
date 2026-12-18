@@ -1,5 +1,5 @@
 /* -------------------------------------------------------------------------
-   Watcho Time â€” "Aurum" layer on top of Beautiful Jekyll
+   Watcho Time ? "Aurum" layer on top of Beautiful Jekyll
    Midnight ink, champagne gold, warm paper and fine watchmaker details.
    ------------------------------------------------------------------------- */
 
@@ -144,13 +144,7 @@ blockquote {
 }
 
 .navbar-custom .navbar-brand::before {
-  content: "â—†";
-  display: inline-block;
-  margin-right: 10px;
-  font-size: 7px;
-  line-height: 1;
-  color: var(--wt-gold);
-  vertical-align: 0.4em;
+  content: none;
 }
 
 .navbar-custom .navbar-brand:hover,
@@ -1120,13 +1114,108 @@ body:has(.wt-method) .intro-header.no-img .page-heading h1 {
 .blog-post ul,
 .blog-post ol,
 .post-content ul,
-.post-content ol {
+.post-content ol,
+.page-content ul,
+.page-content ol {
   margin-bottom: 1.4rem;
 }
 
+.blog-post ul,
+.post-content ul,
+.page-content ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.blog-post ol,
+.post-content ol,
+.page-content ol {
+  list-style: none;
+  padding-left: 0;
+  counter-reset: wt-ol;
+}
+
 .blog-post li,
-.post-content li {
-  margin-bottom: 0.45rem;
+.post-content li,
+.page-content li {
+  margin-bottom: 0.55rem;
+  line-height: 1.75;
+}
+
+.blog-post ul > li,
+.post-content ul > li,
+.page-content ul > li {
+  position: relative;
+  padding-left: 1.4rem;
+}
+
+.blog-post ul > li::before,
+.post-content ul > li::before,
+.page-content ul > li::before {
+  content: "";
+  position: absolute;
+  left: 0.1rem;
+  top: 0.78em;
+  width: 0.42rem;
+  height: 0.42rem;
+  border: 1px solid var(--wt-gold);
+  background: transparent;
+  transform: rotate(45deg);
+}
+
+.blog-post ol > li,
+.post-content ol > li,
+.page-content ol > li {
+  counter-increment: wt-ol;
+  position: relative;
+  padding-left: 2rem;
+}
+
+.blog-post ol > li::before,
+.post-content ol > li::before,
+.page-content ol > li::before {
+  content: counter(wt-ol, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 0.05em;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--wt-gold-strong);
+}
+
+/* Keep checklist component styling authoritative */
+.blog-post .wt-checklist ul,
+.post-content .wt-checklist ul,
+.page-content .wt-checklist ul,
+.blog-post .wt-checklist ol,
+.post-content .wt-checklist ol,
+.page-content .wt-checklist ol {
+  padding-left: 0;
+  list-style: none;
+}
+
+.blog-post .wt-checklist ul > li,
+.post-content .wt-checklist ul > li,
+.page-content .wt-checklist ul > li,
+.blog-post .wt-checklist ol > li,
+.post-content .wt-checklist ol > li,
+.page-content .wt-checklist ol > li {
+  padding-left: 0;
+  position: static;
+}
+
+.blog-post .wt-checklist ul > li::before,
+.post-content .wt-checklist ul > li::before,
+.page-content .wt-checklist ul > li::before {
+  content: counter(wt-check, decimal-leading-zero);
+  position: static;
+  width: auto;
+  height: auto;
+  border: 0;
+  background: none;
+  transform: none;
 }
 
 .blog-post table {
