@@ -98,12 +98,14 @@ On a pre-owned watch, check that the dial is consistent. Replaced hands or a ref
 
 ## A dial checklist
 
+<div class="wt-checklist">
 - I can read the time quickly in normal and low light
 - The hands contrast with the dial and are easy to tell apart
 - I like how the markers and numerals look
 - The sub-dials and date window are clear
 - I have seen the finish in real light, if possible
 - I know the type of lume and how it performs
+</div>
 
 ## Final thoughts
 

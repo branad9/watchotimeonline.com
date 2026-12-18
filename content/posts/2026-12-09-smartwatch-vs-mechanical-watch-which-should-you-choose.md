@@ -90,12 +90,14 @@ A smartwatch collects data, from location to activity, so it is worth reading th
 
 ## A choice checklist
 
+<div class="wt-checklist">
 - I know whether I want features or craft
 - I have thought about charging, winding and servicing
 - I have compared the total cost over several years
 - I have thought about privacy and distraction
 - I know whether I want one watch or two
 - I have chosen one that fits my wrist and my style
+</div>
 
 ## Final thoughts
 

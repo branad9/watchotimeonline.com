@@ -97,6 +97,7 @@ Our [watch guides](/guides/) explain more about care and maintenance.
 
 ## A vintage-watch checklist
 
+<div class="wt-checklist">
 - I have researched the model, its years and its variations
 - I have asked whether the dial, hands, case and movement are original
 - I have seen clear photos, including the movement and serial numbers
@@ -105,6 +106,7 @@ Our [watch guides](/guides/) explain more about care and maintenance.
 - I understand the water resistance limits
 - I have asked about radium or old lume, if relevant
 - I have read the return policy in writing
+</div>
 
 ## Final thoughts
 

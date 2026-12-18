@@ -89,12 +89,14 @@ If you cannot try the watch on, use the numbers.
 
 ## A watch-size checklist
 
+<div class="wt-checklist">
 - I have measured my wrist circumference and the width of the flat top
 - I know the case diameter, lug-to-lug length and thickness of the watch
 - The lug-to-lug length fits within the flat top of my wrist
 - I have checked the thickness against my usual sleeves
 - I have checked the bracelet or strap range
 - I know the return policy, if I am buying online
+</div>
 
 ## Final thoughts
 

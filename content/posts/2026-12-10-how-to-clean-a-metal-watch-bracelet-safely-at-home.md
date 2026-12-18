@@ -115,6 +115,7 @@ A watchmaker can clean the bracelet with the right tools, check the pins and cla
 
 ## A bracelet-cleaning checklist
 
+<div class="wt-checklist">
 - I have checked the water resistance and the crown
 - I am using lukewarm water and mild soap
 - I brush gently between the links and around the clasp
@@ -122,6 +123,7 @@ A watchmaker can clean the bracelet with the right tools, check the pins and cla
 - I dry the watch thoroughly
 - I check for moisture under the crystal
 - I take valuable or uncertain watches to a watchmaker
+</div>
 
 ## Final thoughts
 

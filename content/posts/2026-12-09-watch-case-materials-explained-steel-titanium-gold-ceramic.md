@@ -129,12 +129,14 @@ Our [watch care guides](/guides/) explain more about cleaning and storage, and o
 
 ## A case-material checklist
 
+<div class="wt-checklist">
 - I know which material the case is made from
 - I have thought about weight and comfort on my wrist
 - I know how well it resists scratches and knocks
 - I understand how it will age
 - I have checked for any skin sensitivities
 - I know how to clean and care for it
+</div>
 
 ## Final thoughts
 

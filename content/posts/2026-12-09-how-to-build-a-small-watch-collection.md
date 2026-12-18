@@ -94,6 +94,7 @@ Adjust it for your life. Someone who dresses casually may skip the dress watch, 
 
 ## A collecting checklist
 
+<div class="wt-checklist">
 - I know the role each watch plays in my collection
 - I have a total budget and a limit per watch
 - I have included servicing and other running costs
@@ -101,6 +102,7 @@ Adjust it for your life. Someone who dresses casually may skip the dress watch, 
 - I am not buying a duplicate
 - I have a plan to wear, store and insure them
 - I keep records of each watch
+</div>
 
 ## Final thoughts
 

@@ -82,6 +82,7 @@ A watch can be a complete counterfeit, or it can be genuine with some replaced p
 
 ## A safe-buying checklist
 
+<div class="wt-checklist">
 - The price is in line with similar listings
 - The seller has a verifiable history and consistent details
 - I have seen clear photos, including the serial and case back
@@ -90,6 +91,7 @@ A watch can be a complete counterfeit, or it can be genuine with some replaced p
 - I have a written return policy
 - Shipping is tracked, insured and signed for
 - I will record myself opening the package
+</div>
 
 ## Final thoughts
 

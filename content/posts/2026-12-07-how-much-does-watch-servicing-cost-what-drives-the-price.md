@@ -88,12 +88,14 @@ Check the cost of servicing before you buy, especially for a mechanical or compl
 
 ## A servicing-cost checklist
 
+<div class="wt-checklist">
 - I know what a typical service for my watch includes
 - I have asked for an itemised written estimate
 - I know whether seals and water resistance testing are included
 - I have asked about warranty on the work
 - I have compared an authorised and an independent option, if suitable
 - I have a yearly amount in mind for servicing
+</div>
 
 ## Final thoughts
 

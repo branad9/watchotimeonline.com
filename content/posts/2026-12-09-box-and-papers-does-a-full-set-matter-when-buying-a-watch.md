@@ -88,6 +88,7 @@ Keep the box, papers, tags and receipts. Store them together, safe and dry, and 
 
 ## A box-and-papers checklist
 
+<div class="wt-checklist">
 - I know exactly what is included in the sale
 - The serial and reference numbers on the papers match the watch
 - The papers look consistent with the brand and the era
@@ -95,6 +96,7 @@ Keep the box, papers, tags and receipts. Store them together, safe and dry, and 
 - I have compared the price with and without a full set
 - I have a clear, written return policy
 - I have considered an independent check for an expensive watch
+</div>
 
 ## Final thoughts
 

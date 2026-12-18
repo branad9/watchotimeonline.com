@@ -106,6 +106,7 @@ If you cannot decide, there are safer options:
 
 ## A watch-gift checklist
 
+<div class="wt-checklist">
 - I know what style and size of watch they already wear
 - I have checked the case diameter, lug-to-lug length and thickness
 - I have chosen a style that suits their life
@@ -113,6 +114,7 @@ If you cannot decide, there are safer options:
 - I have set a budget that includes sizing and servicing
 - I have read the return policy and will include a gift receipt
 - I have decided whether engraving is a good idea
+</div>
 
 ## Final thoughts
 

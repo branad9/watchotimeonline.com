@@ -82,6 +82,7 @@ A strap you can swap easily is helpful. A rubber or fabric strap dries quickly a
 
 ## A travel checklist
 
+<div class="wt-checklist">
 - I have chosen one or two watches that suit the trip
 - Valuable watches are in my carry-on, in a padded case
 - I have photos of the watch and serial number, and my papers are with me
@@ -89,6 +90,7 @@ A strap you can swap easily is helpful. A rubber or fabric strap dries quickly a
 - I know how to set the time and date safely
 - I have checked the water resistance and crown before swimming
 - I keep the watch away from magnets, heat and chemicals
+</div>
 
 ## Final thoughts
 

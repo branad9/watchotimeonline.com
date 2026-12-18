@@ -95,6 +95,7 @@ Our [watch care guides](/guides/) explain the routine.
 
 ## A first-watch checklist
 
+<div class="wt-checklist">
 - I know whether I want an automatic or a manual watch
 - I have chosen a simple style that suits my wardrobe
 - The size and thickness fit my wrist
@@ -102,6 +103,7 @@ Our [watch care guides](/guides/) explain the routine.
 - I have checked the water resistance, crystal and finishing
 - I know the warranty and who services the watch
 - I have read the return policy
+</div>
 
 ## Final thoughts
 

@@ -94,12 +94,14 @@ Replaced crystals are not always a concern, but you should know. Our [pre-owned 
 
 ## A crystal checklist
 
+<div class="wt-checklist">
 - I know which crystal material the watch uses
 - I understand how it resists scratches and knocks
 - I have checked for an anti-reflective coating
 - I know whether the crystal is original
 - I know how to clean and protect it
 - I have it replaced promptly if it cracks
+</div>
 
 ## Final thoughts
 

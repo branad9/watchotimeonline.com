@@ -76,11 +76,13 @@ For more terms you may see in listings, see our [Watch Basics glossary](/basics/
 
 ## Quick checklist
 
+<div class="wt-checklist">
 - I know whether I want to change a battery or wind a watch
 - I wear one watch most days, or I rotate several
 - I understand that mechanical watches need periodic servicing
 - I have checked the power reserve of any automatic I am considering
 - I know to keep mechanical watches away from strong magnets
+</div>
 
 
 ## Final thoughts
