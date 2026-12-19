@@ -98,14 +98,16 @@ Our [watch guides](/guides/) explain more about care and maintenance.
 ## A vintage-watch checklist
 
 <div class="wt-checklist">
-- I have researched the model, its years and its variations
-- I have asked whether the dial, hands, case and movement are original
-- I have seen clear photos, including the movement and serial numbers
-- I know the service history, and who can service it in future
-- I have budgeted for a service
-- I understand the water resistance limits
-- I have asked about radium or old lume, if relevant
-- I have read the return policy in writing
+<ul>
+<li>I have researched the model, its years and its variations</li>
+<li>I have asked whether the dial, hands, case and movement are original</li>
+<li>I have seen clear photos, including the movement and serial numbers</li>
+<li>I know the service history, and who can service it in future</li>
+<li>I have budgeted for a service</li>
+<li>I understand the water resistance limits</li>
+<li>I have asked about radium or old lume, if relevant</li>
+<li>I have read the return policy in writing</li>
+</ul>
 </div>
 
 ## Final thoughts

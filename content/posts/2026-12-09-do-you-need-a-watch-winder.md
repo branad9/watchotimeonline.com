@@ -83,12 +83,14 @@ Our [watch care guides](/guides/) explain storage and maintenance in more detail
 ## A winder checklist
 
 <div class="wt-checklist">
-- I own automatic watches that I do not wear every day
-- I have checked my watch’s recommended turns per day and direction
-- The winder has adjustable settings and rest periods
-- It is designed to limit magnetism and is quiet
-- I have compared it with simpler options, such as rotating or hand winding
-- I know how to set and care for each watch
+<ul>
+<li>I own automatic watches that I do not wear every day</li>
+<li>I have checked my watch’s recommended turns per day and direction</li>
+<li>The winder has adjustable settings and rest periods</li>
+<li>It is designed to limit magnetism and is quiet</li>
+<li>I have compared it with simpler options, such as rotating or hand winding</li>
+<li>I know how to set and care for each watch</li>
+</ul>
 </div>
 
 ## Final thoughts

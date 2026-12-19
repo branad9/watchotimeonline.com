@@ -83,14 +83,16 @@ A watch can be a complete counterfeit, or it can be genuine with some replaced p
 ## A safe-buying checklist
 
 <div class="wt-checklist">
-- The price is in line with similar listings
-- The seller has a verifiable history and consistent details
-- I have seen clear photos, including the serial and case back
-- I have asked for a video call or a video of the watch
-- I am paying through a protected method inside the platform
-- I have a written return policy
-- Shipping is tracked, insured and signed for
-- I will record myself opening the package
+<ul>
+<li>The price is in line with similar listings</li>
+<li>The seller has a verifiable history and consistent details</li>
+<li>I have seen clear photos, including the serial and case back</li>
+<li>I have asked for a video call or a video of the watch</li>
+<li>I am paying through a protected method inside the platform</li>
+<li>I have a written return policy</li>
+<li>Shipping is tracked, insured and signed for</li>
+<li>I will record myself opening the package</li>
+</ul>
 </div>
 
 ## Final thoughts

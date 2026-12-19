@@ -88,12 +88,14 @@ Perfect accuracy is not the point of a mechanical watch. If you value precision 
 ## An accuracy checklist
 
 <div class="wt-checklist">
-- I know the accuracy range stated for my watch
-- I have measured the rate over several days, not just one
-- I keep the watch away from magnets
-- I wind it fully and wear it regularly
-- I know to see a watchmaker if it suddenly changes
-- I have it serviced according to the manufacturer’s guidance
+<ul>
+<li>I know the accuracy range stated for my watch</li>
+<li>I have measured the rate over several days, not just one</li>
+<li>I keep the watch away from magnets</li>
+<li>I wind it fully and wear it regularly</li>
+<li>I know to see a watchmaker if it suddenly changes</li>
+<li>I have it serviced according to the manufacturer’s guidance</li>
+</ul>
 </div>
 
 ## Final thoughts

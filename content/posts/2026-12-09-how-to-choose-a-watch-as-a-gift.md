@@ -107,13 +107,15 @@ If you cannot decide, there are safer options:
 ## A watch-gift checklist
 
 <div class="wt-checklist">
-- I know what style and size of watch they already wear
-- I have checked the case diameter, lug-to-lug length and thickness
-- I have chosen a style that suits their life
-- I have chosen a movement that suits their tastes and upkeep
-- I have set a budget that includes sizing and servicing
-- I have read the return policy and will include a gift receipt
-- I have decided whether engraving is a good idea
+<ul>
+<li>I know what style and size of watch they already wear</li>
+<li>I have checked the case diameter, lug-to-lug length and thickness</li>
+<li>I have chosen a style that suits their life</li>
+<li>I have chosen a movement that suits their tastes and upkeep</li>
+<li>I have set a budget that includes sizing and servicing</li>
+<li>I have read the return policy and will include a gift receipt</li>
+<li>I have decided whether engraving is a good idea</li>
+</ul>
 </div>
 
 ## Final thoughts

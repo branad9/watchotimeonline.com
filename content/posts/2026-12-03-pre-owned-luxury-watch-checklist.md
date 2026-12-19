@@ -77,14 +77,16 @@ Compare the watch with several similar listings of the same reference, condition
 ## The pre-owned checklist
 
 <div class="wt-checklist">
-- I have seen clear photos of the case, dial, case back and serial and reference numbers
-- I know what papers, box and service records are included
-- I have asked about polishing and replaced parts
-- Every function works, and the crown and pushers feel right
-- I know how the watch is keeping time and when it was last serviced
-- I have read the written return and authentication policy
-- I am paying through a method with buyer protection
-- I have compared the price with similar listings
+<ul>
+<li>I have seen clear photos of the case, dial, case back and serial and reference numbers</li>
+<li>I know what papers, box and service records are included</li>
+<li>I have asked about polishing and replaced parts</li>
+<li>Every function works, and the crown and pushers feel right</li>
+<li>I know how the watch is keeping time and when it was last serviced</li>
+<li>I have read the written return and authentication policy</li>
+<li>I am paying through a method with buyer protection</li>
+<li>I have compared the price with similar listings</li>
+</ul>
 </div>
 
 

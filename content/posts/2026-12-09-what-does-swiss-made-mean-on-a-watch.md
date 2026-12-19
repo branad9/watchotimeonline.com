@@ -65,12 +65,14 @@ When buying a pre-owned watch, the origin claim is one of many details to verify
 ## An origin checklist
 
 <div class="wt-checklist">
-- I have read the exact wording on the dial and case back
-- I understand that Swiss Made is an origin label, not a quality guarantee
-- I know the difference between “Swiss Made” and “Swiss movement”
-- I have checked what other origin claims actually cover
-- I have judged the watch on construction and finishing too
-- For pre-owned, I have checked that the details are consistent
+<ul>
+<li>I have read the exact wording on the dial and case back</li>
+<li>I understand that Swiss Made is an origin label, not a quality guarantee</li>
+<li>I know the difference between “Swiss Made” and “Swiss movement”</li>
+<li>I have checked what other origin claims actually cover</li>
+<li>I have judged the watch on construction and finishing too</li>
+<li>For pre-owned, I have checked that the details are consistent</li>
+</ul>
 </div>
 
 ## Final thoughts

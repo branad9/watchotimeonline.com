@@ -84,12 +84,14 @@ Our [watch care guides](/guides/) cover more.
 ## A GMT checklist
 
 <div class="wt-checklist">
-- I know whether I need a second time zone
-- I understand how the 24-hour scale and the GMT hand work
-- I know whether the watch is a true GMT or a caller
-- I can read the dial easily
-- I know how to set it, and have read the manual
-- I have checked the servicing costs
+<ul>
+<li>I know whether I need a second time zone</li>
+<li>I understand how the 24-hour scale and the GMT hand work</li>
+<li>I know whether the watch is a true GMT or a caller</li>
+<li>I can read the dial easily</li>
+<li>I know how to set it, and have read the manual</li>
+<li>I have checked the servicing costs</li>
+</ul>
 </div>
 
 ## Final thoughts

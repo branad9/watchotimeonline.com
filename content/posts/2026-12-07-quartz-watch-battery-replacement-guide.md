@@ -72,12 +72,14 @@ Our [watch guides](/guides/) explain cleaning and storage, and our [Watch Basics
 ## A battery checklist
 
 <div class="wt-checklist">
-- I know the battery code from my manual or the old battery
-- I have checked the signs of a low battery, so I act early
-- I have chosen who will replace it, and asked about a gasket check
-- I will have the water resistance tested if I rely on it
-- I have asked about a warranty on the work
-- I keep the receipt for my records
+<ul>
+<li>I know the battery code from my manual or the old battery</li>
+<li>I have checked the signs of a low battery, so I act early</li>
+<li>I have chosen who will replace it, and asked about a gasket check</li>
+<li>I will have the water resistance tested if I rely on it</li>
+<li>I have asked about a warranty on the work</li>
+<li>I keep the receipt for my records</li>
+</ul>
 </div>
 
 ## Final thoughts

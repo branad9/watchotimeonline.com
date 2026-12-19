@@ -83,13 +83,15 @@ On a pre-owned watch, ask when the water resistance was last tested, and whether
 ## A water resistance checklist
 
 <div class="wt-checklist">
-- I know what my watch’s rating means in everyday terms
-- I have checked the manual for the manufacturer’s guidance
-- The crown is fully screwed down before the watch gets wet
-- I avoid hot showers, steam and sudden temperature changes
-- I rinse the watch in fresh water after the sea, if it is rated for it
-- I have had the watch pressure-tested recently if I rely on it
-- I stop wearing it and see a watchmaker if I spot moisture
+<ul>
+<li>I know what my watch’s rating means in everyday terms</li>
+<li>I have checked the manual for the manufacturer’s guidance</li>
+<li>The crown is fully screwed down before the watch gets wet</li>
+<li>I avoid hot showers, steam and sudden temperature changes</li>
+<li>I rinse the watch in fresh water after the sea, if it is rated for it</li>
+<li>I have had the watch pressure-tested recently if I rely on it</li>
+<li>I stop wearing it and see a watchmaker if I spot moisture</li>
+</ul>
 </div>
 
 ## Final thoughts

@@ -88,13 +88,15 @@ On vintage watches, original, unpolished cases are particularly valued, and over
 ## A polishing checklist
 
 <div class="wt-checklist">
-- I have compared the case with photos of an unpolished example of the same model
-- The edges, bevels and lugs look crisp
-- The hallmarks and serial number are clear
-- I have asked the seller about polishing, in writing
-- I have seen close-up photos in good light
-- I have a clear return policy
-- I understand that polishing removes metal
+<ul>
+<li>I have compared the case with photos of an unpolished example of the same model</li>
+<li>The edges, bevels and lugs look crisp</li>
+<li>The hallmarks and serial number are clear</li>
+<li>I have asked the seller about polishing, in writing</li>
+<li>I have seen close-up photos in good light</li>
+<li>I have a clear return policy</li>
+<li>I understand that polishing removes metal</li>
+</ul>
 </div>
 
 ## Final thoughts

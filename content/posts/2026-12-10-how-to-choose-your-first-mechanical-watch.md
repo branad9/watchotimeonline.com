@@ -96,13 +96,15 @@ Our [watch care guides](/guides/) explain the routine.
 ## A first-watch checklist
 
 <div class="wt-checklist">
-- I know whether I want an automatic or a manual watch
-- I have chosen a simple style that suits my wardrobe
-- The size and thickness fit my wrist
-- I have a budget that includes servicing
-- I have checked the water resistance, crystal and finishing
-- I know the warranty and who services the watch
-- I have read the return policy
+<ul>
+<li>I know whether I want an automatic or a manual watch</li>
+<li>I have chosen a simple style that suits my wardrobe</li>
+<li>The size and thickness fit my wrist</li>
+<li>I have a budget that includes servicing</li>
+<li>I have checked the water resistance, crystal and finishing</li>
+<li>I know the warranty and who services the watch</li>
+<li>I have read the return policy</li>
+</ul>
 </div>
 
 ## Final thoughts

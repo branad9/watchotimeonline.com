@@ -101,11 +101,13 @@ Our [pre-owned buying guide](/pre-owned/) covers what to ask, and our [Watch Bas
 ## A complications checklist
 
 <div class="wt-checklist">
-- I know which complications I will use regularly
-- I understand how each one is set and operated
-- I have asked about servicing costs for the movement
-- I have checked that every function works
-- I have compared a simpler model to see whether I need the extras
+<ul>
+<li>I know which complications I will use regularly</li>
+<li>I understand how each one is set and operated</li>
+<li>I have asked about servicing costs for the movement</li>
+<li>I have checked that every function works</li>
+<li>I have compared a simpler model to see whether I need the extras</li>
+</ul>
 </div>
 
 ## Final thoughts

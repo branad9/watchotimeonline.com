@@ -95,13 +95,15 @@ Adjust it for your life. Someone who dresses casually may skip the dress watch, 
 ## A collecting checklist
 
 <div class="wt-checklist">
-- I know the role each watch plays in my collection
-- I have a total budget and a limit per watch
-- I have included servicing and other running costs
-- I have tried or researched each watch before buying
-- I am not buying a duplicate
-- I have a plan to wear, store and insure them
-- I keep records of each watch
+<ul>
+<li>I know the role each watch plays in my collection</li>
+<li>I have a total budget and a limit per watch</li>
+<li>I have included servicing and other running costs</li>
+<li>I have tried or researched each watch before buying</li>
+<li>I am not buying a duplicate</li>
+<li>I have a plan to wear, store and insure them</li>
+<li>I keep records of each watch</li>
+</ul>
 </div>
 
 ## Final thoughts

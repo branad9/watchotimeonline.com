@@ -88,12 +88,14 @@ Our [watch care guides](/guides/) cover more.
 ## A chronograph checklist
 
 <div class="wt-checklist">
-- I know what each pusher does
-- I know how to start, stop and reset the stopwatch
-- I can read the sub-dials and the central hand
-- I know whether the pushers are screw-down
-- I have thought about quartz and mechanical upkeep
-- I have tested the functions before buying
+<ul>
+<li>I know what each pusher does</li>
+<li>I know how to start, stop and reset the stopwatch</li>
+<li>I can read the sub-dials and the central hand</li>
+<li>I know whether the pushers are screw-down</li>
+<li>I have thought about quartz and mechanical upkeep</li>
+<li>I have tested the functions before buying</li>
+</ul>
 </div>
 
 ## Final thoughts
